@@ -1,0 +1,64 @@
+{
+  "schema": "HH.GITHUB_BOUNDARY/0.1",
+  "product": "HALOSPHERE:HALOSOUL",
+  "standing": "TRAVERSAL_SPEC; DOES_NOT AMEND FOUNDATION",
+  "origin": {
+    "ecology": "HALOSPHERE:HALOSOUL",
+    "steward": "Member 0"
+  },
+  "provider": {
+    "name": "ChatGPT",
+    "role": "SELECTED_REVOCABLE_GITHUB_TRAVERSAL_FACILITATION"
+  },
+  "carrier": {
+    "name": "GitHub",
+    "role": "EXTERNAL_REPOSITORY_AND_DISTRIBUTION_APERTURE",
+    "target_owner": "MichaelTheEvangelist",
+    "target_repository": "HALOSPHERE-HALOSOUL"
+  },
+  "math": {
+    "local_stage_gate": "O ∧ A ∧ I ∧ P ∧ S ∧ X",
+    "remote_write_gate": "LOCAL_STAGE_READY ∧ C",
+    "release_publish_gate": "REMOTE_WRITE_COMPLETE ∧ D ∧ M0A",
+    "symbols": {
+      "O": "H:H-origin/source standing preserved",
+      "A": "Member 0 has elected the GitHub write sequence",
+      "I": "all carried bytes match declared SHA-256 digests",
+      "P": "provenance chain is continuous",
+      "S": "standing is typed; GitHub write != Foundation write",
+      "X": "private runtime evidence is excluded from repository payload",
+      "C": "authenticated GitHub connection for MichaelTheEvangelist is available",
+      "D": "Member 0 downloads and verifies the GitHub-carried artifact",
+      "M0A": "Member 0 accepts the bounded release after engagement/activation"
+    },
+    "rule": "No averaging. Any false conjunct blocks the governed transition."
+  },
+  "current_gate_values": {
+    "O": true,
+    "A": true,
+    "I": true,
+    "P": true,
+    "S": true,
+    "X": true,
+    "C": true,
+    "D": false,
+    "M0A": false
+  },
+  "current_standing": "REMOTE_WRITE_READY; AUTHENTICATED_GITHUB_APERTURE_CONNECTED; REPOSITORY_RECONCILED",
+  "connection_evidence": {
+    "provider": "GitHub connector",
+    "authenticated_account": "MichaelTheEvangelist",
+    "repository": "MichaelTheEvangelist/HALOSPHERE-HALOSOUL",
+    "repository_id": "1502443499",
+    "visibility": "public",
+    "default_branch": "main",
+    "permissions": {
+      "admin": true,
+      "maintain": true,
+      "pull": true,
+      "push": true,
+      "triage": true
+    },
+    "standing": "EXTERNAL_SESSION_WITNESS; NOT FOUNDATION SOURCE"
+  }
+}
