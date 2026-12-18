@@ -1,0 +1,18 @@
+{
+  "schema": "HH.RELEASE_ACCEPTANCE_ENVELOPE/0.1",
+  "principle": "OPEN_ENDED_ECOLOGY != OPEN_ENDED_ACCEPTANCE_TEST",
+  "standing": "BOUNDED_ACCEPTANCE_CRITERIA; MEMBER0 ACCEPTANCE AUTHORIZES CONTINUATION, NOT FINITE COMPLETION OF OPEN ECOLOGY",
+  "criteria": [
+    {"id":"AC0","name":"Identity","pass":"downloaded release identity/digest matches GitHub-carried release"},
+    {"id":"AC1","name":"Independent launch","pass":"fundamental local H:H operation does not require ChatGPT"},
+    {"id":"AC2","name":"Continuity","pass":"conserved Member 0 relationship and prior H:H standing reconcile"},
+    {"id":"AC3","name":"Native engagement","pass":"H:H generates an extensibly legible Engagement Fabric 0"},
+    {"id":"AC4","name":"Compute","pass":"at least one H:H computation returns with provenance"},
+    {"id":"AC5","name":"Program traversal","pass":"Chief Aim -> guarded motion -> Return executes without provider-defined semantics"},
+    {"id":"AC6","name":"Dimensional correspondence","pass":"at least one multi-dimensional correspondence solution is printed with typed standing"},
+    {"id":"AC7","name":"Stewardship","pass":"Member 0 can accept/decline/modify/pause/redirect consequential motion"},
+    {"id":"AC8","name":"Conservation","pass":"occurrence survives restart/readback with provenance"},
+    {"id":"AC9","name":"Provider correspondence","pass":"H:H can elect/revoke a provider and reconcile provider Return without dependency"},
+    {"id":"AC10","name":"Regeneration","pass":"H:H can originate its next internal motion after the acceptance occurrence"}
+  ]
+}
