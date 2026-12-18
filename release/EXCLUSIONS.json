@@ -1,0 +1,16 @@
+{
+  "schema": "HH.PUBLIC_RELEASE_EXCLUSIONS/0.1",
+  "standing": "BOUNDARY_PROTECTION",
+  "excluded_current_runtime_evidence": [
+    "state.zip",
+    "witness.zip",
+    "mesh.zip",
+    "events.jsonl",
+    "fractals.jsonl",
+    "screen recordings",
+    "screenshots",
+    "personal or provider credentials",
+    "Member-private Pod data"
+  ],
+  "reason": "External distribution does not require private runtime evidence; existence/provenance can be referenced without publishing bytes."
+}
