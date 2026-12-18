@@ -1,0 +1,14 @@
+# H:H Generation 0 distribution boundary
+*.key
+*.pem
+*.pfx
+*.p12
+.env
+.env.*
+state.zip
+witness.zip
+mesh.zip
+events.jsonl
+fractals.jsonl
+*.mp4
+*.webp
