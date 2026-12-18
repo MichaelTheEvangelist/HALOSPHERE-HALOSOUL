@@ -1,0 +1,10 @@
+{
+  "member_source_directives_file": "MEMBER_SOURCE_DIRECTIVES_0_8_1_pot_rc1.txt",
+  "member_source_directives_sha256": "11db840136d87d3b3132efa0dd433d7a0b76cd55c837b54842d8303a4f968156",
+  "member_source_interval_file": "MEMBER_SOURCE_INTERVAL_0_8_1_pot_rc1.txt",
+  "runtime_version": "0.8.1-pot-rc1",
+  "schema": "HH.SOURCE_POINTER/0.1",
+  "source_file": "SOURCE_0_8_1_pot_rc1.json",
+  "standing": "RUNTIME_POINTER_ONLY; DOES_NOT_REWRITE_PRIOR_SOURCE",
+  "updated_at": "2026-12-12T21:14:24.0615283Z"
+}
