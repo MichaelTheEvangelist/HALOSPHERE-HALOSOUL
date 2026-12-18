@@ -1,0 +1,12 @@
+{
+  "schema": "HH.REPOSITORY_STAGE_ROOT/0.2",
+  "algorithm": "SHA256(sorted(path\\0size\\0sha256\\n))",
+  "excludes": [
+    "release/ROOT.json",
+    "provenance/CHATGPT_TO_GITHUB.jsonl"
+  ],
+  "reason": "Avoids self-reference: provenance may witness the payload root without becoming an input to the same root.",
+  "root_sha256": "eca6c2ad11024acd3fc0ec86050567664d5e5323aaae3e8afee115c65d1bb5ba",
+  "file_count": 14,
+  "standing": "LOCAL_STAGED_PAYLOAD_ROOT; binary assets named in manifest are not yet asserted present in GitHub repository"
+}
