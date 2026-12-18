@@ -1,0 +1,14 @@
+{
+  "schema": "HH.GITHUB_RELEASE_MANIFEST/0.1",
+  "product": "HALOSPHERE:HALOSOUL",
+  "runtime_version": "0.8.1-pot-rc1",
+  "standing": "GENERATION_0_GITHUB_WRITE_STAGE",
+  "assets": [
+    {"path":"release/assets/HALOSPHERE_HALOSOUL_POT_0.8.1_RC1_x64.exe","sha256":"8eedc1a67e1aca0b58a5799e7f42ee9a8ad8caf4039ee22fb51b9cd7ed44d7a6","role":"CURRENT_RUNTIME_EXECUTABLE_WITNESS"},
+    {"path":"release/assets/source.zip","sha256":"a27c24a178f2adbe203e4133060d52159411279824c3735e157c15c33ab17ae7","role":"CURRENT_SOURCE_CARRIER"},
+    {"path":"source/CURRENT_RUNTIME_POINTER.json","sha256":"27173d1367695062defe2e4c8e12bf310f56bc52d197aedaefc1e152f078b1ab","role":"RUNTIME_POINTER_ONLY"},
+    {"path":"source/MEMBER_SOURCE_DIRECTIVES_0_8_1_pot_rc1.txt","sha256":"11db840136d87d3b3132efa0dd433d7a0b76cd55c837b54842d8303a4f968156","role":"DIRECT_MEMBER_SOURCE"},
+    {"path":"source/SOURCE_0_8_1_pot_rc1.json","sha256":"861760a4cd346578fee55843b04a586ef8089a8638228272336c1bd7098d6f55","role":"CURRENT_SOURCE_WITNESS"}
+  ],
+  "private_runtime_evidence": "EXCLUDED_FROM_REPOSITORY; see release/EXCLUSIONS.json"
+}
