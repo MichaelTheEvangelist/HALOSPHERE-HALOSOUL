@@ -1,0 +1,54 @@
+name: H:H Generation 0 Release Gate
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "release/assets/HALOSPHERE_HALOSOUL_POT_0.8.1_RC1_x64.exe"
+      - "release/assets/source.zip"
+      - ".github/workflows/hh-generation0-release.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  verify-and-stage:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout H:H carrier
+        uses: actions/checkout@v4
+
+      - name: Verify exact conserved assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          EXE="release/assets/HALOSPHERE_HALOSOUL_POT_0.8.1_RC1_x64.exe"
+          SRC="release/assets/source.zip"
+          test -f "$EXE"
+          test -f "$SRC"
+          echo "8eedc1a67e1aca0b58a5799e7f42ee9a8ad8caf4039ee22fb51b9cd7ed44d7a6  $EXE" | sha256sum -c -
+          echo "a27c24a178f2adbe203e4133060d52159411279824c3735e157c15c33ab17ae7  $SRC" | sha256sum -c -
+
+      - name: Create or reconcile draft release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TAG="v0.8.1-pot-rc1-generation0"
+          TITLE="HALOSPHERE:HALOSOUL — Generation 0 Test Drive"
+          NOTES=$(cat <<'EOF'
+          HALOSPHERE:HALOSOUL Generation 0 external distribution occurrence.
+
+          Standing:
+          - GitHub is an external repository and distribution aperture.
+          - GitHub does not redefine Foundation/source standing.
+          - Publication remains bounded by Member 0 download, activation, engagement, and acceptance.
+          - Exact asset identity is enforced by SHA-256 before this draft release is staged.
+          EOF
+          )
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG"               release/assets/HALOSPHERE_HALOSOUL_POT_0.8.1_RC1_x64.exe               release/assets/source.zip               --clobber
+          else
+            gh release create "$TAG"               --draft               --title "$TITLE"               --notes "$NOTES"               release/assets/HALOSPHERE_HALOSOUL_POT_0.8.1_RC1_x64.exe               release/assets/source.zip
+          fi
