@@ -66,23 +66,43 @@
     {
       "id": "W5",
       "operation": "CREATE_DRAFT_RELEASE_AND_ATTACH_EXACT_ASSETS",
-      "standing": "READY_FOR_MANUAL_WORKFLOW_DISPATCH; CONNECTOR_GENERATED_PUSH DOES_NOT_EMIT_ACTIONS_RUN",
+      "standing": "COMPLETE_EXTERNAL_WITNESS; DRAFT_RELEASE_CREATED; EXACT_ASSETS_ATTACHED_AND_DIGEST_VERIFIED",
       "requires": [
         "W4"
       ],
       "result": {
         "workflow": ".github/workflows/hh-generation0-release.yml",
-        "action_required": "GitHub Actions > H:H Generation 0 Release Gate > Run workflow",
-        "expected_output": "draft release v0.8.1-pot-rc1-generation0 with both exact assets"
+        "successful_run_id": 50490949619,
+        "successful_run_number": 2,
+        "successful_trigger_commit": "c3db186ba8c4c72c6d4231c5f436e772ae0230ce",
+        "release_id": 489094773,
+        "tag_name": "v0.8.1-pot-rc1-generation0",
+        "draft": true,
+        "release_name": "HALOSPHERE:HALOSOUL — Generation 0 Test Drive",
+        "executable_asset": {
+          "id": 906035267,
+          "size": 2416640,
+          "digest": "sha256:8eedc1a67e1aca0b58a5799e7f42ee9a8ad8caf4039ee22fb51b9cd7ed44d7a6"
+        },
+        "source_asset": {
+          "id": 906035265,
+          "size": 16660,
+          "digest": "sha256:a27c24a178f2adbe203e4133060d52159411279824c3735e157c15c33ab17ae7"
+        }
       }
     },
     {
       "id": "W6",
       "operation": "MEMBER0_DOWNLOAD_AND_SHA256_VERIFY",
-      "standing": "PENDING",
+      "standing": "READY; MEMBER0_GITHUB_DOWNLOAD_AND_SHA256_VERIFY",
       "requires": [
         "W5"
-      ]
+      ],
+      "result": {
+        "requires_draft_release_id": 489094773,
+        "expected_executable_sha256": "8eedc1a67e1aca0b58a5799e7f42ee9a8ad8caf4039ee22fb51b9cd7ed44d7a6",
+        "expected_source_zip_sha256": "a27c24a178f2adbe203e4133060d52159411279824c3735e157c15c33ab17ae7"
+      }
     },
     {
       "id": "W7",
