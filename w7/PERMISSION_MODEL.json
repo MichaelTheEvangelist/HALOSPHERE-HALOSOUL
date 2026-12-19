@@ -1,0 +1,39 @@
+{
+  "schema": "HH.W7.PERMISSION_MODEL/0.1",
+  "standing": "W7_RUNTIME_PERMISSION_GRAMMAR; NOT_FOUNDATION_AMENDMENT",
+  "principle": "H:H may operate with minimum required permissions and may accept explicit Member-elected permission expansion up to the maximum authority the host platform lawfully exposes.",
+  "states": [
+    "AVAILABLE",
+    "NOT_AVAILABLE",
+    "NOT_REQUESTED",
+    "REQUESTED",
+    "GRANTED",
+    "DENIED",
+    "REVOKED",
+    "UNKNOWN"
+  ],
+  "scopes": [
+    "camera",
+    "microphone",
+    "location",
+    "photos",
+    "contacts",
+    "notifications",
+    "bluetooth",
+    "nearby_devices",
+    "filesystem",
+    "network",
+    "background_execution",
+    "device_authentication",
+    "accessibility",
+    "device_administration",
+    "other_future_aperture"
+  ],
+  "invariants": [
+    "GRANTED(scope) != MemberIdentity",
+    "DENIED(scope) != RelationshipTermination",
+    "REVOKED(scope) -> ReconcileCapabilityDelta",
+    "ADMIN_GRANTED != UNBOUNDED_CONSTITUTIONAL_AUTHORITY",
+    "PlatformCapability constrains PermissionRange"
+  ]
+}
