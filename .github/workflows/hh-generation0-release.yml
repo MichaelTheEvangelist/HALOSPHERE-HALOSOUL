@@ -1,4 +1,5 @@
 name: H:H Generation 0 Release Gate
+# H:H trigger witness: exact assets present
 
 on:
   workflow_dispatch:
