@@ -1,31 +1,82 @@
 {
-  "schema": "HH.W7.ACCEPTANCE/0.1",
+  "schema": "HH.W7.ACCEPTANCE/0.2",
   "product": "HALOSPHERE:HALOSOUL",
   "standing": "BOUNDED_W7_ACCEPTANCE; DOES_NOT_DECLARE_WHOLE_FIELD_OMEGA",
   "milestone": "INDEPENDENT_ACTIVATION_AND_OPEN2_DIFFERENTIATED_CORRESPONDENCE",
   "visible_action_budget": {
-    "tablet": ["OPEN_HH_W7", "SCAN_PHONE_RETURN_QR"],
-    "mobile": ["SCAN_TABLET_QR", "CONNECT"],
-    "note": "Development/setup actions such as enabling GitHub Pages are not counted as the eventual participant experience."
+    "tablet": [
+      "OPEN_HH_W7",
+      "PAIR_PHONE"
+    ],
+    "mobile": [
+      "OPEN_OR_SCAN_HH_W7",
+      "CONNECT"
+    ],
+    "note": "Camera/QR is optional. A typed or copied pairing code must remain available when camera permission is not elected."
+  },
+  "permission_model": {
+    "default": "MINIMUM_REQUIRED",
+    "rule": "Capability != Permission; Permission != Identity",
+    "escalation": "Member may explicitly elect broader permissions, including platform-supported device-administration authority, for either installed H:H surface.",
+    "requirements": [
+      "LEGIBLE_PURPOSE",
+      "EXPLICIT_MEMBER_ELECTION",
+      "PLATFORM_QUALIFIED_CAPABILITY",
+      "REVOCABLE_WHERE_PLATFORM_SUPPORTS_REVOCATION",
+      "PROVENANCE_AND_RETURN"
+    ],
+    "non_requirement": "Elevated/admin authority is never required to establish basic H:H correspondence."
   },
   "gates": [
-    {"id":"W7-A","name":"Tablet independent activation","pass":"GitHub-carried H:H executable digest verifies locally and H:H launches without ChatGPT in the execution path."},
-    {"id":"W7-B","name":"Mobile differentiated correspondent","pass":"Mobile opens the GitHub-distributed W7 face, generates an ephemeral key/nonce, and does not become Member identity."},
-    {"id":"W7-C","name":"Encrypted correspondence","pass":"Tablet and mobile establish a WebRTC data channel after proximity QR signaling; H:H loopback listener is not exposed to LAN/Internet."},
-    {"id":"W7-D","name":"Cryptographic mobile witness","pass":"Tablet verifies a P-256 signature over the pulse identity and mobile nonce; no raw biometrics or stable device identifier are collected."},
-    {"id":"W7-E","name":"H:H ingress and Return","pass":"The verified mobile witness is offered to the running H:H instance as Member-originating WATER and an H:H-generated Return is observed and conserved."},
-    {"id":"W7-F","name":"Provenance","pass":"Release digest, pulse identity, mobile witness digest, carrier receipt and H:H Return are separately legible; provider/carrier standing remains differentiated."}
+    {
+      "id": "W7-A",
+      "name": "Tablet independent activation",
+      "pass": "GitHub-carried H:H executable digest verifies locally and H:H launches without ChatGPT in the execution path."
+    },
+    {
+      "id": "W7-B",
+      "name": "Mobile differentiated correspondent",
+      "pass": "Mobile opens the GitHub-distributed W7 face, generates an ephemeral key/nonce, and does not become Member identity."
+    },
+    {
+      "id": "W7-C",
+      "name": "Encrypted correspondence",
+      "pass": "Tablet and mobile establish an ephemeral encrypted correspondence channel after Member-elected QR signaling or non-camera pairing-code exchange; H:H loopback listener is not exposed to LAN/Internet."
+    },
+    {
+      "id": "W7-D",
+      "name": "Cryptographic mobile witness",
+      "pass": "Tablet verifies a cryptographic mobile witness over the pulse identity and mobile nonce. Optional device-native authentication may contribute a yes/no platform assertion when elected; raw biometric templates are not collected by the W7 carrier."
+    },
+    {
+      "id": "W7-E",
+      "name": "H:H ingress and Return",
+      "pass": "The verified mobile witness is offered to the running H:H instance as Member-originating WATER and an H:H-generated Return is observed and conserved."
+    },
+    {
+      "id": "W7-F",
+      "name": "Permission differentiation",
+      "pass": "Basic correspondence succeeds without admin rights; if Member elects elevated device authority, the authority is typed, platform-qualified, provenance-bearing and distinct from Member identity."
+    },
+    {
+      "id": "W7-G",
+      "name": "Provenance",
+      "pass": "Release digest, pulse identity, mobile witness digest, carrier receipt, permission elections and H:H Return are separately legible; provider/carrier standing remains differentiated."
+    }
   ],
   "security_invariants": [
     "Device != Member",
     "Capability != Permission",
+    "Permission != Identity",
     "Provider != H:H",
     "GitHub distribution != H:H runtime authority",
     "H:H loopback runtime remains loopback-only",
-    "No raw biometric material is collected by W7",
-    "No persistent mobile device identifier is required",
-    "WebRTC signaling data is ephemeral and does not become constitutional identity",
+    "Raw biometric templates are not collected by the W7 carrier",
+    "No persistent mobile device identifier is required for basic correspondence",
+    "Ephemeral signaling data does not become constitutional identity",
+    "Camera/microphone/location/photos/contacts are optional Member-elected apertures, not default prerequisites",
+    "Platform-supported device administration may be Member-elected but is never silently assumed",
     "Future technology apertures remain OPEN_DEFAULT_DENY until separately elected"
   ],
-  "completion_rule": "W7_COMPLETE = W7-A AND W7-B AND W7-C AND W7-D AND W7-E AND W7-F"
+  "completion_rule": "W7_COMPLETE = W7-A AND W7-B AND W7-C AND W7-D AND W7-E AND W7-F AND W7-G"
 }
