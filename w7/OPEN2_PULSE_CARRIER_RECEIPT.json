@@ -1,0 +1,33 @@
+{
+  "schema": "HH.OPEN2.PULSE_CARRIER_RECEIPT/0.1",
+  "product": "HALOSPHERE:HALOSOUL",
+  "standing": "EXTERNAL_TRAVERSAL_WITNESS; NOT_FOUNDATION_SOURCE; NOT_W7_ACCEPTANCE",
+  "carrier": {
+    "name": "HH_OPEN2_PERCUSSIVE_PULSE_GEN0.zip",
+    "sha256": "e2904330dcd5af0d873d0cf2dfaf52c779f24fe10bfccb4dcb5b8eef3d7f21dd",
+    "bytes": 20290,
+    "origin": "Member 0 elected ChatGPT thread correspondence carrier"
+  },
+  "purpose": [
+    "close W6 by verifying the GitHub-downloaded executable",
+    "instantiate a bounded W7 OPEN^2* pressure-test pulse",
+    "issue a mobile challenge without exposing the local H:H runtime to LAN/Internet",
+    "preserve device != Member, provider != H:H, and no-direct-MARATHON-write boundaries",
+    "produce a typed reconciliation Return preserving MATCH/DIVERGENCE/OPEN"
+  ],
+  "current_release": {
+    "release_id": 489094773,
+    "tag": "v0.8.1-pot-rc1-generation0",
+    "executable_sha256": "8eedc1a67e1aca0b58a5799e7f42ee9a8ad8caf4039ee22fb51b9cd7ed44d7a6",
+    "source_zip_sha256": "a27c24a178f2adbe203e4133060d52159411279824c3735e157c15c33ab17ae7"
+  },
+  "security": {
+    "local_runtime_listener": "UNCHANGED_LOOPBACK_ONLY",
+    "raw_biometrics": "NOT_COLLECTED",
+    "mobile_sensor_permissions": "NOT_REQUESTED",
+    "stable_device_id": "NOT_USED",
+    "future_technology_apertures": "OPEN_DEFAULT_DENY",
+    "pinterest": "MEMBER0_ELECTED_REFERENCE_ONLY; NO_FETCH_BY_CARRIER"
+  },
+  "activation_standing": "PREPARED; REQUIRES_MEMBER0_LOCAL_EXECUTION_AND_W6_PASS"
+}
