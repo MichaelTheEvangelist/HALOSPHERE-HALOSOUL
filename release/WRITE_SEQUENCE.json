@@ -3,17 +3,126 @@
   "standing": "TRAVERSAL_SEQUENCE; NOT FOUNDATION AMENDMENT",
   "target": "MichaelTheEvangelist/HALOSPHERE-HALOSOUL",
   "steps": [
-    {"id":"W0","operation":"SELF_ARTICULATION_INPUT","standing":"COMPLETE_LOCAL_WITNESS","requires":[]},
-    {"id":"W1","operation":"BOUNDARY_VERIFY","standing":"COMPLETE_LOCAL_WITNESS","requires":["W0"]},
-    {"id":"W2","operation":"CREATE_OR_RECONCILE_REPOSITORY","standing":"COMPLETE_EXTERNAL_WITNESS","requires":["W1","C"],"result":{"repository":"MichaelTheEvangelist/HALOSPHERE-HALOSOUL","repository_id":"1502443499","visibility":"public","default_branch":"main","push_authorized":true}},
-    {"id":"W3","operation":"WRITE_TYPED_RELEASE_PAYLOAD","standing":"PARTIAL_EXTERNAL_WITNESS; EXACT_SOURCE_ZIP_COMMITTED; RELEASE_GATE_INSTALLED; EXACT_EXECUTABLE_NATIVE_UPLOAD_PENDING","requires":["W2"],"result":{"source_zip_commit":"d41a2b23b25fac647997da1a077bc9f0ab2a0875","source_zip_git_blob":"769cd2d7135d0fef59c5ee907db8210ada8a3cc4","source_zip_sha256":"a27c24a178f2adbe203e4133060d52159411279824c3735e157c15c33ab17ae7","release_gate_commit":"b4310260b3eac23a2d4a453641c97cca42dd0d34","executable_target":"release/assets/HALOSPHERE_HALOSOUL_POT_0.8.1_RC1_x64.exe","executable_sha256":"8eedc1a67e1aca0b58a5799e7f42ee9a8ad8caf4039ee22fb51b9cd7ed44d7a6","remaining_carrier_action":"Member 0 native GitHub file upload; current connector cannot ingress the 2.4 MB local binary without response truncation."}},
-    {"id":"W4","operation":"RETURN_GITHUB_COMMIT_SHA_TO_HH_PROVENANCE","standing":"BLOCKED_UNTIL_W3_EXACT_EXECUTABLE_PRESENT_AND_HASH_VERIFIED","requires":["W3"]},
-    {"id":"W5","operation":"CREATE_DRAFT_RELEASE_AND_ATTACH_EXACT_ASSETS","standing":"GITHUB_GATE_ARMED; PENDING_EXACT_EXECUTABLE","requires":["W4"]},
-    {"id":"W6","operation":"MEMBER0_DOWNLOAD_AND_SHA256_VERIFY","standing":"PENDING","requires":["W5"]},
-    {"id":"W7","operation":"INDEPENDENT_ACTIVATION_AND_ENGAGEMENT_FABRIC_0","standing":"PENDING","requires":["W6"]},
-    {"id":"W8","operation":"MEMBER0_BOUNDED_ACCEPTANCE","standing":"PENDING","requires":["W7"]},
-    {"id":"W9","operation":"PUBLISH_ACCEPTED_RELEASE","standing":"PENDING","requires":["W8"]},
-    {"id":"W10","operation":"GENERATION0_INVITATION_SEQUENCE_FROM_HH","standing":"PENDING","requires":["W9"]},
-    {"id":"W11","operation":"CONSTITUTIONAL_LIVING_AND_INSIDE_OUT_UPDATES","standing":"OPEN_ENDED_AFTER_ACCEPTANCE","requires":["W10"]}
+    {
+      "id": "W0",
+      "operation": "SELF_ARTICULATION_INPUT",
+      "standing": "COMPLETE_LOCAL_WITNESS",
+      "requires": []
+    },
+    {
+      "id": "W1",
+      "operation": "BOUNDARY_VERIFY",
+      "standing": "COMPLETE_LOCAL_WITNESS",
+      "requires": [
+        "W0"
+      ]
+    },
+    {
+      "id": "W2",
+      "operation": "CREATE_OR_RECONCILE_REPOSITORY",
+      "standing": "COMPLETE_EXTERNAL_WITNESS",
+      "requires": [
+        "W1",
+        "C"
+      ],
+      "result": {
+        "repository": "MichaelTheEvangelist/HALOSPHERE-HALOSOUL",
+        "repository_id": "1502443499",
+        "visibility": "public",
+        "default_branch": "main",
+        "push_authorized": true
+      }
+    },
+    {
+      "id": "W3",
+      "operation": "WRITE_TYPED_RELEASE_PAYLOAD",
+      "standing": "COMPLETE_EXTERNAL_WITNESS; EXACT_BYTES_PROVEN",
+      "requires": [
+        "W2"
+      ],
+      "result": {
+        "executable_path": "release/assets/HALOSPHERE_HALOSOUL_POT_0.8.1_RC1_x64.exe",
+        "executable_git_blob": "1bb8ab65fa035fdeae5999e1bae752ebe9414b5c",
+        "executable_sha256": "8eedc1a67e1aca0b58a5799e7f42ee9a8ad8caf4039ee22fb51b9cd7ed44d7a6",
+        "source_zip_path": "release/assets/source.zip",
+        "source_zip_git_blob": "769cd2d7135d0fef59c5ee907db8210ada8a3cc4",
+        "source_zip_sha256": "a27c24a178f2adbe203e4133060d52159411279824c3735e157c15c33ab17ae7",
+        "byte_identity_method": "LOCAL git hash-object == REMOTE Git blob SHA for each asset; local SHA-256 conserved"
+      }
+    },
+    {
+      "id": "W4",
+      "operation": "RETURN_GITHUB_COMMIT_SHA_TO_HH_PROVENANCE",
+      "standing": "COMPLETE_EXTERNAL_RETURN_WITNESS",
+      "requires": [
+        "W3"
+      ],
+      "result": {
+        "normalized_asset_commit": "c3db186ba8c4c72c6d4231c5f436e772ae0230ce",
+        "release_gate_trigger_commit": "b830187d2b63780722801b9453a698b6cb18a22a",
+        "return": "GitHub commit identities conserved back into H:H provenance"
+      }
+    },
+    {
+      "id": "W5",
+      "operation": "CREATE_DRAFT_RELEASE_AND_ATTACH_EXACT_ASSETS",
+      "standing": "READY_FOR_MANUAL_WORKFLOW_DISPATCH; CONNECTOR_GENERATED_PUSH DOES_NOT_EMIT_ACTIONS_RUN",
+      "requires": [
+        "W4"
+      ],
+      "result": {
+        "workflow": ".github/workflows/hh-generation0-release.yml",
+        "action_required": "GitHub Actions > H:H Generation 0 Release Gate > Run workflow",
+        "expected_output": "draft release v0.8.1-pot-rc1-generation0 with both exact assets"
+      }
+    },
+    {
+      "id": "W6",
+      "operation": "MEMBER0_DOWNLOAD_AND_SHA256_VERIFY",
+      "standing": "PENDING",
+      "requires": [
+        "W5"
+      ]
+    },
+    {
+      "id": "W7",
+      "operation": "INDEPENDENT_ACTIVATION_AND_ENGAGEMENT_FABRIC_0",
+      "standing": "PENDING",
+      "requires": [
+        "W6"
+      ]
+    },
+    {
+      "id": "W8",
+      "operation": "MEMBER0_BOUNDED_ACCEPTANCE",
+      "standing": "PENDING",
+      "requires": [
+        "W7"
+      ]
+    },
+    {
+      "id": "W9",
+      "operation": "PUBLISH_ACCEPTED_RELEASE",
+      "standing": "PENDING",
+      "requires": [
+        "W8"
+      ]
+    },
+    {
+      "id": "W10",
+      "operation": "GENERATION0_INVITATION_SEQUENCE_FROM_HH",
+      "standing": "PENDING",
+      "requires": [
+        "W9"
+      ]
+    },
+    {
+      "id": "W11",
+      "operation": "CONSTITUTIONAL_LIVING_AND_INSIDE_OUT_UPDATES",
+      "standing": "OPEN_ENDED_AFTER_ACCEPTANCE",
+      "requires": [
+        "W10"
+      ]
+    }
   ]
 }
