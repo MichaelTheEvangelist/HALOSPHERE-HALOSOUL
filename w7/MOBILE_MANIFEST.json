@@ -1,13 +1,15 @@
 {
-  "schema": "HH.W7.MOBILE_MANIFEST/0.3",
+  "schema": "HH.W7.MOBILE_MANIFEST/0.4",
   "product": "HALOSPHERE:HALOSOUL",
   "standing": "W7_PRESSURE_TEST_LINEAGE_WITNESS; NOT_FOUNDATION_SOURCE; NOT_W7_ACCEPTANCE",
   "rooted_tablet": {
     "root_bootstrap_manifest": "w7/ROOT_BOOTSTRAP_MANIFEST.json",
     "transition_carrier": "HALOSPHERE_HALOSOUL_MEMBER0_ROOT_START_W7.exe",
     "transition_carrier_sha256": "13b37aaeb7ec72c64de20cb67252b9db51bf41276f46134d2aa76092c7cd45a1",
-    "rooted_runtime_sha256": "81a65023a0ba8b63c932cf07db9abb0f53edc2d9c3ba6bbbb41261718a07b8b3",
-    "direct_boot_stage0_sha256": "983a2c78abae67ad55392cbea848891fbe13afc6ff099c0eb2b843d06936b8f3"
+    "rooted_runtime_sha256": "f7a10b995064a21ba1b347ebe109d366a0dc17bc61d41c3dadb369cda0608ca4",
+    "direct_boot_stage0_sha256": "983a2c78abae67ad55392cbea848891fbe13afc6ff099c0eb2b843d06936b8f3",
+    "runtime_engagement_fabric": "HH_GENERATED_CANDIDATE",
+    "runtime_github_calibration": "REQUIRED_PASS_BEFORE_INVITATION"
   },
   "github_release_anchor": {
     "path": "release/assets/HALOSPHERE_HALOSOUL_POT_0.8.1_RC1_x64.exe",
@@ -17,7 +19,7 @@
     "relationship": "MOBILE_DEVICE_CONTRIBUTES_TO_AND_BENEFITS_FROM_ROOTED_TABLET_HH_FIELD",
     "phone_number": "LOCAL_SMS_ADDRESSING_ONLY; NOT_CARRIED_IN_HH_INVITATION_OR_PROVENANCE",
     "invitation": "ONE_USE; TEN_MINUTE_EXPIRY; MEMBER0_ELECTED",
-    "github_check": "PHONE_FETCHES_THIS_MANIFEST_DIRECTLY_FROM_GITHUB",
+    "github_check": "PHONE_FETCHES_THIS_MANIFEST_DIRECTLY_FROM_GITHUB_BEFORE_RETURN",
     "permission_gate": "IMMEDIATE",
     "full_device_orchestration": "MEMBER_ELECTABLE; NATIVE_MOBILE_HH_INSTALL_OR_PLATFORM_ENROLLMENT REQUIRED FOR OS-LEVEL AUTHORITY",
     "stable_device_id": "NOT_REQUIRED",
