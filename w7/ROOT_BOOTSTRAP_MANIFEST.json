@@ -1,0 +1,55 @@
+{
+  "schema": "HH.W7.ROOT_BOOTSTRAP/0.1",
+  "product": "HALOSPHERE:HALOSOUL",
+  "standing": "W7_IN_MOTION; NOT_FOUNDATION_SOURCE; NOT_W7_ACCEPTANCE",
+  "member": "MEMBER_0",
+  "root_relationship": "DEVICE -> H:H_ROOT -> H:H_RUNTIME -> ELECTED_SUBSTRATE_CORRESPONDENCE",
+  "transition_carrier": {
+    "filename": "HALOSPHERE_HALOSOUL_MEMBER0_ROOT_START_W7.exe",
+    "sha256": "13b37aaeb7ec72c64de20cb67252b9db51bf41276f46134d2aa76092c7cd45a1",
+    "role": "HOSTED_TRANSITION_CARRIER_FOR_CURRENT_TABLET",
+    "behavior": [
+      "Member elects Essential Correspondence or Full Device Orchestration",
+      "Windows is recorded only as CURRENT_HOST_CORRESPONDENT_FOR_TRANSITION",
+      "GitHub RC1 anchor is downloaded and SHA-256 verified before launch",
+      "Direct-boot Stage 0 is staged but never silently installed",
+      "Root bootstrap receipt is passed into H:H and conserved in MARATHON"
+    ]
+  },
+  "direct_boot_stage0": {
+    "filename": "HALOSPHERE_HALOSOUL_DIRECT_BOOT_ROOT_W7_STAGE0_X64.EFI",
+    "package": "HH_W7_DIRECT_BOOT_ROOT_STAGE0.zip",
+    "efi_sha256": "983a2c78abae67ad55392cbea848891fbe13afc6ff099c0eb2b843d06936b8f3",
+    "package_sha256": "ba867f0a73c4ad0e3d84b5c07c97c242a41cfbb98d1441b055f770cd821bcc24",
+    "architecture": "x86_64",
+    "format": "UEFI_APPLICATION",
+    "standing": "STATIC_VALIDATED; DETERMINISTIC_REBUILD; MEMBER0_DEVICE_BOOT_OBSERVATION_PENDING",
+    "root_witness": "UEFI variable HH_ROOT_WITNESS_W7",
+    "handoff": [
+      "WINDOWS",
+      "COMMON_LINUX_EFI_PATHS",
+      "FIRMWARE_RETURN"
+    ],
+    "full_runtime_claim": false
+  },
+  "rooted_runtime_candidate": {
+    "filename": "HALOSPHERE_HALOSOUL_W7_ROOTED_CANDIDATE_x64.exe",
+    "sha256": "81a65023a0ba8b63c932cf07db9abb0f53edc2d9c3ba6bbbb41261718a07b8b3",
+    "source_lineage": "HALOSPHERE_HALOSOUL_0_8_1_LAUNCH_RECOVERY_SOURCE + W7 root receipt + one-use mobile invitation/Return delta",
+    "verification": [
+      "go test ./...",
+      "deterministic Windows x64 rebuild byte equality"
+    ],
+    "mobile_motion": "PHONE_NUMBER_LOCAL_ONLY -> ONE_USE_INVITATION -> MOBILE_RETURN -> H:H CORRESPONDENCE"
+  },
+  "github_release_anchor": {
+    "path": "release/assets/HALOSPHERE_HALOSOUL_POT_0.8.1_RC1_x64.exe",
+    "sha256": "8eedc1a67e1aca0b58a5799e7f42ee9a8ad8caf4039ee22fb51b9cd7ed44d7a6"
+  },
+  "open_delta": [
+    "Direct-boot Stage 0 has not yet been observed on Member 0 hardware",
+    "UEFI candidate is unsigned; Secure Boot behavior remains device-observation OPEN",
+    "Stage 0 root witness does not itself claim the full post-boot H:H device-orchestration runtime",
+    "Current one-use mobile LAN bridge does not yet satisfy final encrypted cross-device W7 acceptance"
+  ]
+}
