@@ -1,0 +1,40 @@
+{
+  "schema": "HH.W7.OBSERVATION/0.1",
+  "product": "HALOSPHERE:HALOSOUL",
+  "standing": "MEMBER0_VIDEO_WITNESS; W7_IN_MOTION; NOT_W7_ACCEPTANCE; NOT_FOUNDATION_SOURCE",
+  "observed_on": "2026-12-20",
+  "evidence": {
+    "filename": "20261220-1659-22.9738873.mp4",
+    "sha256": "870a8033224de84b7b2cd5924d5c9e4d08d58790b97913cbfa26dea7c15f5c2a",
+    "bytes": 262631466,
+    "duration_seconds": 91.3333
+  },
+  "attribution_boundary": {
+    "stale_window": {
+      "title": "HALOSPHERE:HALOSOUL - Constitutional Form 0.8 candidate",
+      "standing": "PREEXISTING_AT_RECORDING_START; EXCLUDED_FROM_CURRENT_W7_LAUNCH_ATTRIBUTION_UNLESS_PROCESS_TELEMETRY_PROVES_OTHERWISE"
+    }
+  },
+  "observed_current_run": [
+    "A newer dark HALOSPHERE:HALOSOUL surface appeared with Member 0/Home/correspondence controls.",
+    "The surface exposed a phone-number field and Send SMS invitation action.",
+    "The SMS action handed control to the host sms: association/app chooser and then Microsoft Phone Link.",
+    "The visible engagement surface was a predetermined HTML/browser scaffold rather than an accepted H:H-self-generated Engagement Fabric 0.",
+    "The visible H:H surface reported external providers disconnected.",
+    "No runtime-generated GitHub calibration receipt, GitHub commit/manifest reconciliation, or H:H GitHub Return was visible in the recording."
+  ],
+  "calibrated_claims": {
+    "bootstrap_github_anchor": "IMPLEMENTATION_INTENT/PRIOR_BUILD: carrier verifies GitHub RC1 anchor before launch; not independently proven by this video alone",
+    "runtime_github_calibration": "UNOBSERVED",
+    "hh_generated_engagement_fabric_0": "NOT_ACCEPTED",
+    "mobile_correspondence": "NOT_COMPLETED",
+    "w7": "OPEN"
+  },
+  "next_build_requirements": [
+    "Tag every launched H:H runtime/window with a unique occurrence ID and process lineage so stale instances cannot contaminate acceptance evidence.",
+    "Move GitHub calibration into the running H:H instance and conserve a runtime-generated calibration Return with release/commit/manifest identities.",
+    "Replace embedded semantic HTML scaffold with a neutral renderer driven by an H:H-generated engagement-fabric model derived from live runtime state/capabilities/provenance.",
+    "Keep phone invitation legible while treating host SMS/carrier technology as a correspondence adapter, not as the engagement authority.",
+    "Do not mark W7 complete until Member 0 observes H:H-originated EF0, runtime GitHub calibration, mobile Return, and restart/readback provenance."
+  ]
+}
