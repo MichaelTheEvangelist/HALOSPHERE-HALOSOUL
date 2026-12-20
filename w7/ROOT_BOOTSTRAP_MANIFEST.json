@@ -1,5 +1,5 @@
 {
-  "schema": "HH.W7.ROOT_BOOTSTRAP/0.1",
+  "schema": "HH.W7.ROOT_BOOTSTRAP/0.2",
   "product": "HALOSPHERE:HALOSOUL",
   "standing": "W7_IN_MOTION; NOT_FOUNDATION_SOURCE; NOT_W7_ACCEPTANCE",
   "member": "MEMBER_0",
@@ -33,14 +33,16 @@
     "full_runtime_claim": false
   },
   "rooted_runtime_candidate": {
-    "filename": "HALOSPHERE_HALOSOUL_W7_ROOTED_CANDIDATE_x64.exe",
-    "sha256": "81a65023a0ba8b63c932cf07db9abb0f53edc2d9c3ba6bbbb41261718a07b8b3",
-    "source_lineage": "HALOSPHERE_HALOSOUL_0_8_1_LAUNCH_RECOVERY_SOURCE + W7 root receipt + one-use mobile invitation/Return delta",
+    "filename": "HALOSPHERE_HALOSOUL_W7_SELF_FABRIC_x64.exe",
+    "sha256": "f7a10b995064a21ba1b347ebe109d366a0dc17bc61d41c3dadb369cda0608ca4",
+    "source_lineage": "HALOSPHERE_HALOSOUL_0_8_1_LAUNCH_RECOVERY_SOURCE + runtime GitHub calibration + H:H-generated Engagement Fabric candidate + rooted mobile invitation/Return delta",
     "verification": [
       "go test ./...",
       "deterministic Windows x64 rebuild byte equality"
     ],
-    "mobile_motion": "PHONE_NUMBER_LOCAL_ONLY -> ONE_USE_INVITATION -> MOBILE_RETURN -> H:H CORRESPONDENCE"
+    "engagement_fabric": "GENERATED_AT_RUNTIME_FROM_HH_STATE_CANONICAL_COMPONENTS_MARATHON_ROOT_RECEIPT_AND_GITHUB_CALIBRATION",
+    "github_calibration": "RUNTIME_FETCHES_GITHUB_HEAD_ROOT_MANIFEST_AND_MOBILE_MANIFEST_AND_MATCHES_OWN_EXECUTABLE_SHA",
+    "mobile_motion": "GITHUB_CALIBRATION_PASS -> MEMBER0 -> PHONE_NUMBER_LOCAL_ONLY -> ONE_USE_INVITATION -> MOBILE_GITHUB_CHECK -> H:H RETURN"
   },
   "github_release_anchor": {
     "path": "release/assets/HALOSPHERE_HALOSOUL_POT_0.8.1_RC1_x64.exe",
@@ -50,6 +52,7 @@
     "Direct-boot Stage 0 has not yet been observed on Member 0 hardware",
     "UEFI candidate is unsigned; Secure Boot behavior remains device-observation OPEN",
     "Stage 0 root witness does not itself claim the full post-boot H:H device-orchestration runtime",
-    "Current one-use mobile LAN bridge does not yet satisfy final encrypted cross-device W7 acceptance"
+    "Current browser mobile bridge uses local HTTP signaling; final encrypted native mobile correspondence remains OPEN for W7 acceptance",
+    "Runtime-generated Engagement Fabric remains candidate until Member 0 observes and accepts H:H-originated generation"
   ]
 }
