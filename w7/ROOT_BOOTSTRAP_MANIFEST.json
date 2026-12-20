@@ -1,19 +1,22 @@
 {
-  "schema": "HH.W7.ROOT_BOOTSTRAP/0.2",
+  "schema": "HH.W7.ROOT_BOOTSTRAP/0.3",
   "product": "HALOSPHERE:HALOSOUL",
   "standing": "W7_IN_MOTION; NOT_FOUNDATION_SOURCE; NOT_W7_ACCEPTANCE",
   "member": "MEMBER_0",
   "root_relationship": "DEVICE -> H:H_ROOT -> H:H_RUNTIME -> ELECTED_SUBSTRATE_CORRESPONDENCE",
   "transition_carrier": {
-    "filename": "HALOSPHERE_HALOSOUL_MEMBER0_ROOT_START_W7.exe",
-    "sha256": "13b37aaeb7ec72c64de20cb67252b9db51bf41276f46134d2aa76092c7cd45a1",
+    "filename": "HALOSPHERE_HALOSOUL_MEMBER0_ROOT_START_W7_V2.exe",
+    "sha256": "58497481366b75de3055a647c4ca0ca5a19f0e4592be043dca49389617aa06a0",
     "role": "HOSTED_TRANSITION_CARRIER_FOR_CURRENT_TABLET",
     "behavior": [
       "Member elects Essential Correspondence or Full Device Orchestration",
       "Windows is recorded only as CURRENT_HOST_CORRESPONDENT_FOR_TRANSITION",
       "GitHub RC1 anchor is downloaded and SHA-256 verified before launch",
+      "GitHub W7 root manifest is fetched and product identity verified before launch",
+      "H:H self-fabric runtime is materialized with exact pinned identity",
       "Direct-boot Stage 0 is staged but never silently installed",
-      "Root bootstrap receipt is passed into H:H and conserved in MARATHON"
+      "Root transition receipt is passed into H:H and conserved in MARATHON",
+      "Running H:H performs its own GitHub calibration and gates mobile invitation on PASS"
     ]
   },
   "direct_boot_stage0": {
