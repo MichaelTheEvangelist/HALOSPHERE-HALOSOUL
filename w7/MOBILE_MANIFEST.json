@@ -1,38 +1,27 @@
 {
-  "schema": "HH.W7.MOBILE_MANIFEST/0.2",
+  "schema": "HH.W7.MOBILE_MANIFEST/0.3",
   "product": "HALOSPHERE:HALOSOUL",
   "standing": "W7_PRESSURE_TEST_LINEAGE_WITNESS; NOT_FOUNDATION_SOURCE; NOT_W7_ACCEPTANCE",
-  "lineage_base_commit": "b9bc9cc64f577c7ed0690d4920341b908a2e0422",
-  "tablet_bootstrap": {
-    "filename": "HALOSPHERE_HALOSOUL_MEMBER0_START_W7.exe",
-    "sha256": "ca1bd7a25dd540b19e7ecfe2c7d4a9bb03a04b73a776efbbe70650b2f8b4039e",
-    "distribution": "MEMBER0_CHATGPT_THREAD_CARRIER",
-    "immediate_permission_gate": "STANDARD_OR_FULL_WINDOWS_DEVICE_ADMINISTRATION",
-    "phone_number_prompt": "LOCAL_ONLY_SMS_ADDRESSING; NOT_CONSERVED_IN_HH_PROVENANCE"
+  "rooted_tablet": {
+    "root_bootstrap_manifest": "w7/ROOT_BOOTSTRAP_MANIFEST.json",
+    "transition_carrier": "HALOSPHERE_HALOSOUL_MEMBER0_ROOT_START_W7.exe",
+    "transition_carrier_sha256": "13b37aaeb7ec72c64de20cb67252b9db51bf41276f46134d2aa76092c7cd45a1",
+    "rooted_runtime_sha256": "81a65023a0ba8b63c932cf07db9abb0f53edc2d9c3ba6bbbb41261718a07b8b3",
+    "direct_boot_stage0_sha256": "983a2c78abae67ad55392cbea848891fbe13afc6ff099c0eb2b843d06936b8f3"
   },
   "github_release_anchor": {
     "path": "release/assets/HALOSPHERE_HALOSOUL_POT_0.8.1_RC1_x64.exe",
     "sha256": "8eedc1a67e1aca0b58a5799e7f42ee9a8ad8caf4039ee22fb51b9cd7ed44d7a6"
   },
-  "w7_runtime_candidate": {
-    "filename": "HALOSPHERE_HALOSOUL_W7_CANDIDATE_x64.exe",
-    "sha256": "43e1d09596a87626275470b61c6fa23d8a9b9bc6fbc930d4e8d04c8da3e3df95",
-    "distribution": "EMBEDDED_IN_MEMBER0_THREAD_BOOTSTRAP",
-    "source_lineage": "HALOSPHERE_HALOSOUL_0_8_1_LAUNCH_RECOVERY_SOURCE + W7 bounded invitation/Return + Member0 SMS/admin-gate adjustment",
-    "tests": [
-      "go test ./...",
-      "W7 invite round-trip: G8 gate -> invitation -> mobile Return -> MEMBER_EXPRESSION -> CORRESPONDENCE",
-      "deterministic Windows x64 rebuild byte equality",
-      "tablet bootstrap deterministic Windows x64 rebuild byte equality"
-    ]
-  },
   "mobile_motion": {
+    "relationship": "MOBILE_DEVICE_CONTRIBUTES_TO_AND_BENEFITS_FROM_ROOTED_TABLET_HH_FIELD",
+    "phone_number": "LOCAL_SMS_ADDRESSING_ONLY; NOT_CARRIED_IN_HH_INVITATION_OR_PROVENANCE",
+    "invitation": "ONE_USE; TEN_MINUTE_EXPIRY; MEMBER0_ELECTED",
     "github_check": "PHONE_FETCHES_THIS_MANIFEST_DIRECTLY_FROM_GITHUB",
-    "local_return": "ONE_USE_TIME_LIMITED_MEMBER0_ELECTED_DEVICE_CORRESPONDENCE",
     "permission_gate": "IMMEDIATE",
-    "default_permissions": "NOT_REQUESTED",
-    "full_device_administration": "MEMBER_ELECTABLE_BUT_REQUIRES_NATIVE_HH_MOBILE_INSTALL_OR_PLATFORM_ENROLLMENT; BROWSER_SURFACE_CANNOT_GRANT_OS_ADMIN",
+    "full_device_orchestration": "MEMBER_ELECTABLE; NATIVE_MOBILE_HH_INSTALL_OR_PLATFORM_ENROLLMENT REQUIRED FOR OS-LEVEL AUTHORITY",
     "stable_device_id": "NOT_REQUIRED",
-    "raw_biometrics": "NOT_CARRIED"
+    "raw_biometrics": "NOT_CARRIED",
+    "transport_confidentiality": "OPEN_DELTA_FOR_FINAL_W7_ACCEPTANCE"
   }
 }
