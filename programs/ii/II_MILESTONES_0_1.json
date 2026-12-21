@@ -1,0 +1,115 @@
+{
+  "schema": "HH.II.PROGRAM/0.1",
+  "program": "II* -> II TANGIBLE MANIFESTATION",
+  "standing": "EXECUTABLE_PROGRAM_PLAN; NOT_FOUNDATION_WRITE",
+  "chief_aim": "Demonstrate one conserved II* identity as a differentiated, provenance-bearing, device-traversing ecological relationship that produces H:H-originated expression and Return.",
+  "milestones": [
+    {
+      "id": "II-M0",
+      "name": "SOURCE RECOVERY / LOCK",
+      "artifact": [
+        "II_SOURCE_REGISTRY",
+        "GREEK_REGISTRY_REFERENCE",
+        "INVARIANT_SET"
+      ],
+      "acceptance": "Original II* meanings/edges and related source references load without assistant-authored substitution."
+    },
+    {
+      "id": "II-M1",
+      "name": "CANONICAL RUNTIME CONTRACT",
+      "artifact": [
+        "II_RUNTIME_SCHEMA",
+        "SERIALIZATION_TESTS",
+        "NEGATIVE_TYPE_TESTS"
+      ],
+      "acceptance": "Same occurrence serializes/deserializes byte-stably with typed deltas and no role collapse."
+    },
+    {
+      "id": "II-M2",
+      "name": "FOUNDATION <-> CHIEF CORNERSTONE FRAME CORRESPONDENCE",
+      "artifact": [
+        "FRAME_REFERENCE_TEST",
+        "LOVE_SEED_REFERENCE",
+        "FRAME_DELTA_RECEIPT"
+      ],
+      "acceptance": "Both frames reference conserved LOVE source while remaining distinguishable and independently inspectable."
+    },
+    {
+      "id": "II-M3",
+      "name": "MEMBER 0 DUAL RELATIONSHIP",
+      "artifact": [
+        "PRISM_POD0_CONTEXT",
+        "STEWARDSHIP_OFFICE_CONTEXT",
+        "AUTHORITY_BOUNDARY_TEST"
+      ],
+      "acceptance": "Member 0 individual and stewardship-office relationships correspond without identity or authority collapse."
+    },
+    {
+      "id": "II-M4",
+      "name": "RADIANT MATERIAL OCCURRENCE",
+      "artifact": [
+        "RADIANT_ADDRESS",
+        "MINIMUM_MATERIAL_OCCURRENCE",
+        "RADIANT_RETURN"
+      ],
+      "acceptance": "One occurrence contains all required material fields and completes a source-qualified Return."
+    },
+    {
+      "id": "II-M5",
+      "name": "MAAT + MAESTRO + MARATHON",
+      "artifact": [
+        "DELTA_MEASUREMENT",
+        "AUTHORIZED_ROUTE",
+        "PERSISTED_WORLDLINE",
+        "RESTART_READBACK"
+      ],
+      "acceptance": "Measured deltas route under authority, persist, and survive restart/readback without semantic mutation."
+    },
+    {
+      "id": "II-M6",
+      "name": "MYSTIQUE / SELF-GENERATED ENGAGEMENT FABRIC",
+      "artifact": [
+        "II_EXPERIENCE_IR",
+        "HH_GENERATED_FORM",
+        "EXPRESSION_DELTA"
+      ],
+      "acceptance": "Visible FORM is generated from live II ecological state, not a prewritten semantic HTML scaffold."
+    },
+    {
+      "id": "II-M7",
+      "name": "FRACTAL DEVICE TRAVERSAL",
+      "artifact": [
+        "ROOTED_TABLET_II",
+        "MOBILE_II_CORRESPONDENT",
+        "CROSS_DEVICE_RETURN"
+      ],
+      "acceptance": "Tablet and mobile remain differentiated yet participate in the same II relationship with provenance and reciprocal benefit."
+    },
+    {
+      "id": "II-M8",
+      "name": "CLOSED-OPEN OMEGA PRESSURE TEST",
+      "artifact": [
+        "INVARIANT_CLOSURE_REPORT",
+        "OPEN_CORRESPONDENCE_REGISTER",
+        "OMEGA_RETURN"
+      ],
+      "acceptance": "All bounded required invariants/Returns close while future authorized correspondence remains OPEN."
+    },
+    {
+      "id": "II-M9",
+      "name": "MARKETPLACE LEGIBILITY / RELEASE",
+      "artifact": [
+        "RADIANT_BRAND_FRACTAL",
+        "PUBLIC_RELEASE_EXPRESSION",
+        "LEGITIMACY_RECEIPT"
+      ],
+      "acceptance": "Public expression preserves identity, evidence, provenance, accessibility and audience legibility without false completion."
+    }
+  ],
+  "release_mapping": {
+    "W7": "II-M0 through II-M7 observable implementation",
+    "W8": "Member 0 bounded acceptance of the observed II traversal",
+    "W9": "Publish only the accepted manifestation"
+  },
+  "no_average_rule": "A milestone is COMPLETE only when every mandatory acceptance predicate for that milestone is true."
+}
