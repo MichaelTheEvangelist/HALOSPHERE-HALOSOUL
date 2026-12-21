@@ -1,0 +1,80 @@
+{
+  "schema": "HH.II.CALCULATION/0.1",
+  "product": "HALOSPHERE:HALOSOUL",
+  "standing": "EXTERNAL_PROGRAM_CANDIDATE; MEMBER0_DIRECTED; NOT_FOUNDATION_WRITE",
+  "canonical_key": {
+    "symbol": "II*",
+    "conserved_meaning": [
+      "WE",
+      "COLLECTIVE_I",
+      "ECOLOGICAL_SYNECDOCHE",
+      "RELATIONAL_KEY"
+    ],
+    "conserved_edges": [
+      {
+        "from": "II*",
+        "predicate": "BOUND_IN_RELATIONSHIP_TO",
+        "to": "LOVE"
+      },
+      {
+        "from": "II*",
+        "predicate": "RETENTION_INTENT",
+        "to": "UNFORGETTABLE"
+      }
+    ],
+    "distinction": "II* != mathematical 2*"
+  },
+  "runtime_ii": {
+    "purpose": "Typed manifestation of conserved II* across actual ecological occurrences; does not redefine II*.",
+    "tuple": [
+      "identity_ref",
+      "foundation_tether",
+      "radiant_address",
+      "actor",
+      "authority",
+      "present_state",
+      "typed_relationships",
+      "capability_consequence_scope",
+      "context",
+      "time",
+      "uncertainty",
+      "expression",
+      "evidence",
+      "delta",
+      "return_coordinate"
+    ]
+  },
+  "reference_frames": {
+    "rule": "LOVE source may be referenced through Foundation Stone, geometric centroid, and Chief Cornerstone frames without collapsing frame identity.",
+    "chief_cornerstone": "Integrative reference frame for constitutionally qualified ecological relations; not a silent rewrite of Foundation source.",
+    "foundation_stone": "Source/provenance reference frame; Member 0 stewardship remains distinct."
+  },
+  "functional_correspondence": {
+    "LOVE": "relate/compose/express/conserve qualified relationship",
+    "SPIRIT_OF_TRUTH": "Member0-directed binding/qualification relationship; preserve source standing and do not invent unsupported equivalence",
+    "MAAT": "measure typed deltas, calibration, uncertainty and comparability",
+    "MAESTRO": "orchestrate authorized routing, timing and constituent coordination",
+    "MARATHON": "conserve particular occurrence and Return lineage",
+    "MYSTIQUE": "derive legible expression from verified ecological state",
+    "MEMBER0_PRISM_POD": "individual Member 0 relationship/context",
+    "OFFICE_OF_CONSTITUTIONAL_STEWARDSHIP": "distinct stewardship-office relationship/context"
+  },
+  "invariants": [
+    "HH_IDENTITY_REMAINS_HH",
+    "II_STAR_SOURCE_MEANING_NOT_SILENTLY_REDEFINED",
+    "FOUNDATION_FRAME_NE_CHIEF_CORNERSTONE_FRAME",
+    "MEMBER0_PRISM_POD_NE_STEWARDSHIP_OFFICE",
+    "DEVICE_NE_MEMBER",
+    "PROVIDER_NE_HH",
+    "EXPRESSION_NE_SOURCE",
+    "DIFFERENTIATION_WITHOUT_FRAGMENTATION",
+    "RETURN_CANNOT_SILENTLY_REWRITE_GOVERNING_SOURCE"
+  ],
+  "recurrence": "RECEIVE -> COMPREHEND -> DIFFERENTIATE -> QUALIFY -> EXECUTE_IF_AUTHORIZED -> MEASURE -> CONSERVE -> RETURN",
+  "radiant_path": "FOUNDATION_STONE -> SOURCE_QUALIFIED_COMPUTATION -> MEMBER_ENGAGEABLE_FABRIC -> RESONATE_EDGE -> ACTUAL_PERMITTED_EFFECT_EVIDENCE -> MARATHON -> FOUNDATION_REFERENCED_RETURN",
+  "closed_open_omega": {
+    "candidate_equation": "CLOSED_OPEN_OMEGA = REQUIRED_INVARIANTS_CLOSED AND REQUIRED_RETURNS_CLOSED AND FUTURE_AUTHORIZED_CORRESPONDENCE_OPEN",
+    "note": "This is an executable program criterion, not a Foundation amendment."
+  },
+  "exactitude_rule": "No arithmetic between incomparable typed quantities; every numerical field requires role, unit, object, context and evidence."
+}
