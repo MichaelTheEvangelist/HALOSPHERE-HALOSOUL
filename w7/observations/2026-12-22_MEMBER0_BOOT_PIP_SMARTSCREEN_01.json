@@ -1,0 +1,43 @@
+{
+  "schema": "HH.W7.OBSERVATION/0.1",
+  "product": "HALOSPHERE:HALOSOUL",
+  "observed_at_local": "2026-12-22T12:24-06:00",
+  "witness": "Member 0 screen recording",
+  "media": {
+    "filename": "20261222-1824-44.5391392.mp4",
+    "sha256": "06600e69f2c73e97294619427797b7abb075fcf563d076c8c79883185c50b79b",
+    "size_bytes": 251996904,
+    "duration_seconds": 87.1667
+  },
+  "observation": {
+    "runtime_claim": "Member reports product completed load and PIP before unique H:H configuration was established.",
+    "visible_download_boundary": [
+      "Microsoft Defender SmartScreen warning says the H:H executable is not commonly downloaded / could not be verified as safe.",
+      "SmartScreen presents Delete as default action with Keep anyway available.",
+      "Edge Downloads later shows one HALOSPHERE_HALOSOUL_BOOT_PIP_W7.exe entry as Removed and another as Couldn't download - Download error."
+    ],
+    "windows_security_state": [
+      "Virus & threat protection visibly reports No action needed.",
+      "App & browser control visibly reports settings to block potentially unwanted apps are turned off."
+    ],
+    "attribution": "Evidence supports Edge/SmartScreen download reputation interruption/removal. It does NOT establish a Defender malware quarantine after successful H:H configuration.",
+    "stale_surface_boundary": "Older H:H/POT/Constitutional Form windows are visible and are not attributed to the new Boot PIP candidate."
+  },
+  "delta": {
+    "id": "DELTA_DISTRIBUTION_PUBLISHER_IDENTITY",
+    "standing": "OPEN",
+    "description": "H:H executable lacks established Windows publisher/file reputation, allowing SmartScreen to interrupt the download before a durable unique H:H configuration is guaranteed.",
+    "not_equivalent_to": [
+      "H:H runtime failure",
+      "Windows malware verdict",
+      "PIP computation failure",
+      "Direct-boot failure"
+    ]
+  },
+  "acceptance_correction": [
+    "Persist H:H configuration independently of transient browser download location.",
+    "Verify exact executable hash before first durable configuration write.",
+    "Do not disable SmartScreen/Defender as product flow.",
+    "Add publisher-signing/distribution legitimacy to marketplace release program."
+  ]
+}
