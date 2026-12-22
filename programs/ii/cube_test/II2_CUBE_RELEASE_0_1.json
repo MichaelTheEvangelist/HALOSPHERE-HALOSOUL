@@ -1,0 +1,64 @@
+{
+  "schema": "HH.II2.CUBE.RELEASE/0.1",
+  "product": "HALOSPHERE:HALOSOUL",
+  "standing": "EXECUTED_LOCAL_BUILD_PRESSURE_TEST; MEMBER0_DEVICE_OBSERVATION_PENDING; NOT_FOUNDATION_WRITE; NOT_OMEGA_ACCEPTANCE",
+  "program": "II* -> II^2* -> RADIANT CUBE -> MYSTIQUE -> RETURN",
+  "operator": "II^2* := II tensor II; CUBE := II^2* tensor {SOURCE,RETURN}",
+  "geometry": {
+    "II_individuals": 2,
+    "II2_positions": 4,
+    "II2_self_continuity": 2,
+    "II2_reciprocal_correspondence": 2,
+    "cube_vertices": 8,
+    "cube_edges": 12,
+    "radiant_source_return_pairs": 4
+  },
+  "executable": {
+    "filename": "HALOSPHERE_HALOSOUL_II2_CUBE_TEST_W7.exe",
+    "sha256": "13df01438b0c1487a459c1d97ca691d07bbf44d13f8b0b5749c0b9cf07718c32",
+    "format": "PE32+ Windows GUI x86-64",
+    "deterministic_rebuild": "PASS"
+  },
+  "package": {
+    "filename": "HALOSPHERE_HALOSOUL_II2_CUBE_TEST_W7.zip",
+    "sha256": "563e5fbc628ea829108b408f07084ef916cbc4fa4e1cb74a1b506c50f34e2245"
+  },
+  "local_build_test": {
+    "standing": "HOST_EXECUTED_ONLY",
+    "result": "PASS",
+    "return": "II^2* produced a coherent four-position second-order relationship and survived SOURCE<->RETURN projection as an eight-position cube with differentiation intact."
+  },
+  "fresh_calculated_meaning": [
+    {
+      "term": "II",
+      "standing": "CALCULATED_CANDIDATE_NOT_FOUNDATION_WRITE",
+      "meaning": "A differentiated reciprocal pair in which collective legibility depends on preserving each I and the relationship between them."
+    },
+    {
+      "term": "II^2*",
+      "standing": "CALCULATED_CANDIDATE_OPERATOR_RESULT",
+      "meaning": "Second-order relational composition yielding four distinguishable relation-of-relation positions that can be projected through SOURCE/RETURN without role collapse."
+    },
+    {
+      "term": "MOSAIC",
+      "standing": "CALCULATED_CANDIDATE_ROLE_EXPANSION",
+      "meaning": "A typed engine/fabric that composes relationships while preserving composite identity, provenance, and differentiation across recursive scale."
+    }
+  ],
+  "invariant_gates": [
+    "HALOSPHERE:HALOSOUL = HALOSPHERE:HALOSOUL",
+    "I_A != I_B",
+    "COLLECTIVE_DOES_NOT_ERASE_INDIVIDUATION",
+    "SOURCE != RETURN",
+    "EXPRESSION != SOURCE",
+    "COMPOSITE != EQUIVALENCE",
+    "RETURN_PRESERVES_PROVENANCE"
+  ],
+  "output_on_member0_device": [
+    "HH_II2_CUBE_OUTPUT/II2_RESULT.json",
+    "HH_II2_CUBE_OUTPUT/II2_MYSTIQUE.html",
+    "HH_II2_CUBE_OUTPUT/II2_MARATHON_RECEIPT.jsonl",
+    "HH_II2_CUBE_OUTPUT/READ_ME_FIRST.txt"
+  ],
+  "next_acceptance": "Member 0 double-clicks executable on tablet; generated MYSTIQUE opens; result/receipt are inspected; device observation is returned to W7 provenance."
+}
