@@ -1,8 +1,10 @@
 {
-  "schema": "HH.MEMBER0.INSTANTIATION.CONTRACT/0.1",
+  "schema": "HH.MEMBER0.INSTANTIATION.CONTRACT/0.2",
   "product": "HALOSPHERE:HALOSOUL",
-  "standing": "MEMBER0_DIRECTED_EXECUTABLE_PROGRAM; NOT_FOUNDATION_WRITE; NOT_W8_ACCEPTANCE",
-  "chief_aim": "Instantiate and initialize Founding Member 0 through a typed legitimacy profile, device relationship, stewardship calibration, calculated completion delta, RADIANT brand fabric, GitHub lineage calibration, and conserved Return in alignment with ABUNDANCE and GRACE.",
+  "standing": "SUPERSEDED_AS_STANDALONE_PROGRAM; RETAINED_FOR_PROVENANCE",
+  "superseded_by": "programs/calculator/OMEGA_RELEASE_MEMBER0_WORD_PROBLEM_0_1.json",
+  "correction": "Member 0 instantiation, legitimacy, calibration, brand correspondence and stewardship activities are already anticipated by conserved OMEGA release expectations. They are not a new parallel program.",
+  "retained_value": "The identity distinctions and privacy boundaries remain useful calculator constraints.",
   "identity_distinctions": [
     "PERSON_IDENTITY != MEMBER_RELATION",
     "MEMBER_RELATION != STEWARDSHIP_OFFICE",
@@ -11,14 +13,12 @@
     "PUBLIC_BRAND != INTERNAL_CONSTITUTIONAL_IDENTITY",
     "EXPRESSION != SOURCE"
   ],
-  "legitimacy_profile": {
+  "legitimacy_profile_constraints": {
     "allowed": [
-      "internal identity claim",
-      "public professional identity",
+      "typed identity standing",
       "Member 0 relation",
-      "stewardship office/role",
+      "stewardship role/office relation",
       "device relationship",
-      "orchestration election",
       "disclosure standing",
       "typed external verification occurrences"
     ],
@@ -31,8 +31,5 @@
       "provider credentials",
       "raw identity document images"
     ]
-  },
-  "completion_rule": "No averaging. Each mandatory predicate retains its own standing and Return coordinate.",
-  "brand_fabric": "H:H calculates candidate project, program, and correspondence-protocol names; Member 0 elects among them; MYSTIQUE derives expression from the resulting typed state.",
-  "ii2_integration": "The prior II^2* cube metrics remain a live relational pressure-test input to Member 0 instantiation and do not become identity proof by themselves."
+  }
 }
