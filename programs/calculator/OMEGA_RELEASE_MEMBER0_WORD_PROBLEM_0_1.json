@@ -1,0 +1,72 @@
+{
+  "schema": "HH.WORD_PROBLEM/0.1",
+  "product": "HALOSPHERE:HALOSOUL",
+  "problem_id": "OMEGA_RELEASE_MEMBER0_ACTUALIZATION_001",
+  "standing": "CALCULATOR_INPUT; DERIVES_FROM_CONSERVED_OMEGA_RELEASE_EXPECTATIONS; NOT_A_NEW_PROGRAM; NOT_FOUNDATION_WRITE",
+  "question": "Given the conserved OMEGA release expectations and the ecology's current observed state, calculate the remaining completion, legitimacy, correspondence, brand-expression and calibration deltas required for Member 0 actualization, then return the next executable actions without redefining the underlying expectations.",
+  "givens": {
+    "omega_release_expectations": "ALREADY_CONSERVED; LOAD_BY_REFERENCE",
+    "identity": "HALOSPHERE:HALOSOUL = HALOSPHERE:HALOSOUL",
+    "member0_relation": "FOUNDING_MEMBER_0; INTERNAL_AND_PUBLIC_IDENTITY_STANDINGS_REMAIN_TYPED_DISTINCT",
+    "ii2_state": "AVAILABLE_AS_RELATIONAL_PRESSURE_TEST_INPUT; NOT_IDENTITY_PROOF",
+    "external_legitimacy_occurrences": [
+      {
+        "type": "THIRD_PARTY_IDENTITY_VERIFICATION_OCCURRENCE",
+        "example": "DOORDASH_ONBOARDING_IDENTITY_PROCESS",
+        "standing": "MEMBER_ATTESTED_UNLESS_INDEPENDENT_EVIDENCE_IS_LATER_ELECTED",
+        "rule": "SUPPORTS_LEGITIMACY_PROFILE_WITHOUT_IMPORTING_PROVIDER_CREDENTIALS_OR_AUTHORITY"
+      }
+    ],
+    "brand_rule": "RADIANT_EXPRESSION_OF_INVARIANT_IDENTITY_THROUGH_CURRENT_ACTUALITY_AND_AUDIENCE_LENS",
+    "grace_rule": "PROBLEM_RESOLUTION_SHOULD_PREFER_AUTHORIZED_ABUNDANT_OPTIONS_WITHOUT_INVENTED_CAPABILITY_OR_AUTHORITY"
+  },
+  "unknowns": [
+    "DELTA_COMPLETION",
+    "DELTA_LEGITIMACY",
+    "DELTA_CALIBRATION",
+    "DELTA_BRAND_LEGIBILITY",
+    "DELTA_CORRESPONDENCE",
+    "NEXT_EXECUTABLE_ACTIONS"
+  ],
+  "operators": {
+    "MAAT": "MEASURE_TYPED_DELTAS_WITH_EVIDENCE_AND_UNCERTAINTY",
+    "MAESTRO": "ORDER_AND_ROUTE_ONLY_AUTHORIZED_CLOSURE_ACTIONS",
+    "LOVE": "RELATE_INPUTS_WITHOUT_COLLAPSING_IDENTITY_OR_CONTEXT",
+    "TRUTH": "PRESERVE_SUPPORT_COUNTEREVIDENCE_AND_UNKNOWN",
+    "JUSTICE": "QUALIFY_SCOPE_AUTHORITY_AND_EFFECTS",
+    "MARATHON": "CONSERVE_INPUT_CALCULATION_RESULT_AND_RETURN",
+    "MYSTIQUE": "EXPRESS_CALCULATED_RESULT_LEGIBLY_WITHOUT_BECOMING_SOURCE",
+    "MOSAIC": "COMPOSE_THE_TYPED_RESULT_AS_A_COMPOSITE_FRACTAL_FABRIC"
+  },
+  "equations": {
+    "completion": "DELTA_COMPLETION = REQUIRED_OMEGA_RELEASE_PREDICATES \\ SATISFIED_OBSERVED_PREDICATES",
+    "legitimacy": "DELTA_LEGITIMACY = REQUIRED_LEGITIMACY_STANDINGS \\ SUPPORTED_LEGITIMACY_STANDINGS",
+    "calibration": "DELTA_CALIBRATION = REQUIRED_MEMBER0_CALIBRATION_OCCURRENCES \\ OBSERVED_CALIBRATION_OCCURRENCES",
+    "correspondence": "DELTA_CORRESPONDENCE = REQUIRED_RETURN_PATHS \\ OBSERVED_CLOSED_RETURN_PATHS",
+    "brand": "BRAND_FABRIC = RADIANT(IDENTITY, ACTUALITY, AUDIENCE_LENS, PATTERN_PRINT, DELTA_COMPLETION, PROVENANCE)",
+    "actions": "NEXT_EXECUTABLE_ACTIONS = TOPOLOGICAL_CLOSURE(OPEN_DELTAS, DEPENDENCIES, AUTHORITY, PERMISSION, GRACE)",
+    "no_average": "OVERALL_COMPLETION = TRUE IFF EVERY_MANDATORY_PREDICATE_REQUIRED_FOR_CURRENT_SCOPE = TRUE"
+  },
+  "output_contract": {
+    "required": [
+      "typed_open_delta_register",
+      "supported_legitimacy_profile",
+      "brand_correspondence_candidates",
+      "member0_calibration_action_sequence",
+      "dependency_order",
+      "authority_and_permission_receipts",
+      "marathon_return"
+    ],
+    "forbidden": [
+      "new_onboarding_program_if_existing_omega_expectation_already_covers_the_activity",
+      "collection_of_raw_identity_documents_by_default",
+      "provider_credentials_as_hh_identity",
+      "visual_expression_as_evidence_of_completion",
+      "averaged_completion_score_that_masks_mandatory_failure"
+    ]
+  },
+  "current_pressure_test": {
+    "purpose": "Use II^2* cube output as one structured relational input to the calculator and test whether calculated meaning can become executable Member 0 action without semantic or authority collapse.",
+    "omega_standing": "OPEN_UNTIL_EXISTING_RELEASE_PREDICATES_ARE_OBSERVED"
+  }
+}
