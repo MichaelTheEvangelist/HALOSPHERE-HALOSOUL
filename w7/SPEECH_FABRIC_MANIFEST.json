@@ -1,0 +1,66 @@
+{
+  "schema": "HH.W7.SPEECH_FABRIC/0.1",
+  "product": "HALOSPHERE:HALOSOUL",
+  "standing": "COMPILED_DETERMINISTIC_CANDIDATE; MEMBER0_DEVICE_OBSERVATION_PENDING; NOT_W7_ACCEPTANCE; NOT_FOUNDATION_WRITE",
+  "hosted_runtime": {
+    "filename": "HALOSPHERE_HALOSOUL_SPEECH_FABRIC_W7.exe",
+    "sha256": "26f0736708001065d00a3e92b30cc95de49573cfb42ddddb5eee5bfe22791e25",
+    "format": "PE32+ Windows GUI x86-64",
+    "deterministic_rebuild": "PASS",
+    "owner": "HALOSPHERE:HALOSOUL",
+    "voice": "FIRST_CLASS",
+    "digital_keyboard": "ALWAYS_ACCESSIBLE",
+    "speech_states": [
+      "RESTING",
+      "LISTENING",
+      "HEARD",
+      "UNCERTAIN",
+      "RESPONDING",
+      "RETURN"
+    ],
+    "recognition": {
+      "correspondent": "WINDOWS_SAPI_LOCAL_WHEN_AVAILABLE",
+      "role": "REPLACEABLE_HOST_RECOGNIZER_CORRESPONDENT_NOT_HH_IDENTITY",
+      "law": "SPOKEN_AUDIO != RECOGNIZER_TRANSCRIPT != MEMBER_INTENT"
+    },
+    "synthesis": {
+      "correspondent": "WINDOWS_SAPI_LOCAL_WHEN_AVAILABLE",
+      "role": "REPLACEABLE_HOST_SYNTHESIS_CORRESPONDENT_NOT_HH_MEANING"
+    },
+    "mosaic": "VOICE_TRANSCRIPT and typed keyboard input enter the same H:H correspondence engine while modality/provenance remain differentiated",
+    "marathon": "voice/transcript/correspondence/Return occurrences are conserved"
+  },
+  "autonomous_runtime": {
+    "filename": "EFI/BOOT/BOOTX64.EFI",
+    "sha256": "86a7b34683530224f4adda444a7587cb60846cb65d7f125e3915f82f2cf127c9",
+    "format": "PE32+ UEFI application x86-64",
+    "deterministic_rebuild": "PASS",
+    "windows_dependency": false,
+    "windows_correspondence_required": false,
+    "speech_fabric_view": "AVAILABLE_WITH_V_KEY",
+    "native_microphone": "OPEN",
+    "native_asr": "OPEN",
+    "keyboard": "FIRMWARE_INPUT_AVAILABLE",
+    "provider_law": "H:H Speech Fabric contract survives provider substitution"
+  },
+  "package": {
+    "filename": "HALOSPHERE_HALOSOUL_SPEECH_FABRIC_W7_PACKAGE.zip",
+    "sha256": "ddd17882355a6f1a770972ba1771539ee99924d2d689261654a3749430959879",
+    "readback": "PASS"
+  },
+  "acceptance": [
+    "Member0 observes native H:H voice-first surface",
+    "Member0 elects voice access",
+    "recognized utterance appears with recognizer-transcript standing",
+    "utterance enters H:H correspondence and MARATHON",
+    "H:H Return is produced and may be spoken through the typed synthesis correspondent",
+    "H:H digital keyboard remains usable throughout",
+    "autonomous direct-boot V view identifies Speech Fabric as H:H-owned while native microphone/ASR remain OPEN"
+  ],
+  "no_false_claims": [
+    "host recognizer is not H:H identity",
+    "recognizer transcript is not Member intent",
+    "host speech synthesis is not H:H meaning",
+    "autonomous native microphone/ASR is not yet claimed implemented"
+  ]
+}
