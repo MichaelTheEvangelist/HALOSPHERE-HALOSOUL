@@ -1,5 +1,5 @@
 {
-  "schema": "HH.W7.OBSERVATION/0.1",
+  "schema": "HH.W7.OBSERVATION/0.2",
   "product": "HALOSPHERE:HALOSOUL",
   "observed_at_local": "2026-12-22T12:24-06:00",
   "witness": "Member 0 screen recording",
@@ -10,7 +10,7 @@
     "duration_seconds": 87.1667
   },
   "observation": {
-    "runtime_claim": "Member reports product completed load and PIP before unique H:H configuration was established.",
+    "runtime_claim": "MEMBER_WITNESSED: H:H Boot PIP loaded and performed as intended before the downloaded carrier was removed.",
     "visible_download_boundary": [
       "Microsoft Defender SmartScreen warning says the H:H executable is not commonly downloaded / could not be verified as safe.",
       "SmartScreen presents Delete as default action with Keep anyway available.",
@@ -20,13 +20,15 @@
       "Virus & threat protection visibly reports No action needed.",
       "App & browser control visibly reports settings to block potentially unwanted apps are turned off."
     ],
-    "attribution": "Evidence supports Edge/SmartScreen download reputation interruption/removal. It does NOT establish a Defender malware quarantine after successful H:H configuration.",
-    "stale_surface_boundary": "Older H:H/POT/Constitutional Form windows are visible and are not attributed to the new Boot PIP candidate."
+    "attribution": "The removal event is supported by the post-event download trace and Member 0 direct witness. The successful PIP execution before removal is Member-witnessed but not video-witnessed. Do not downgrade PIP performance because the pre-removal screen was not recorded.",
+    "stale_surface_boundary": "Older H:H/POT/Constitutional Form windows are visible and are not attributed to the new Boot PIP candidate.",
+    "pre_removal_video_standing": "NOT_CAPTURED; Member 0 explicitly reports no screen recording was captured before removal.",
+    "removal_standing": "TRACE_SUPPORTED + MEMBER_WITNESSED: previously downloaded HALOSPHERE_HALOSOUL_BOOT_PIP_W7.exe later showed Removed in the browser/download history."
   },
   "delta": {
     "id": "DELTA_DISTRIBUTION_PUBLISHER_IDENTITY",
     "standing": "OPEN",
-    "description": "H:H executable lacks established Windows publisher/file reputation, allowing SmartScreen to interrupt the download before a durable unique H:H configuration is guaranteed.",
+    "description": "H:H PIP computation succeeded, but the transient Windows/Edge distribution carrier did not yet establish sufficiently durable local H:H instance identity before removal.",
     "not_equivalent_to": [
       "H:H runtime failure",
       "Windows malware verdict",
@@ -35,8 +37,10 @@
     ]
   },
   "acceptance_correction": [
-    "Persist H:H configuration independently of transient browser download location.",
-    "Verify exact executable hash before first durable configuration write.",
+    "Treat PIP behavior as MEMBER_WITNESSED_PASS for its bounded function.",
+    "Treat pre-removal graphical evidence as NOT_CAPTURED rather than FAILED or UNOBSERVED.",
+    "Persist H:H configuration independently of transient browser download location immediately on first permitted execution.",
+    "Verify exact executable hash before durable configuration write.",
     "Do not disable SmartScreen/Defender as product flow.",
     "Add publisher-signing/distribution legitimacy to marketplace release program."
   ]
