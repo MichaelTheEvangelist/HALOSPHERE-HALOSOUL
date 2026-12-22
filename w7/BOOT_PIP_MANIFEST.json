@@ -1,0 +1,48 @@
+{
+  "schema": "HH.W7.BOOT_PIP/0.1",
+  "product": "HALOSPHERE:HALOSOUL",
+  "standing": "MEMBER0_THREAD_CARRIED_W7_CANDIDATE; DEVICE_OBSERVATION_PENDING; NOT_W7_ACCEPTANCE; NOT_FOUNDATION_WRITE",
+  "executable": {
+    "filename": "HALOSPHERE_HALOSOUL_BOOT_PIP_W7.exe",
+    "sha256": "262776b11fb601badf182f7fc6db5f2fe621714f20338057cbc3b85c618c3060",
+    "format": "PE32+ Windows GUI x86-64",
+    "deterministic_rebuild": "PASS"
+  },
+  "package": {
+    "filename": "HALOSPHERE_HALOSOUL_BOOT_PIP_W7_PACKAGE.zip",
+    "sha256": "3a24d7c73e1fec74b19b34d7465f265d7a1119ce06fbbd884e3b3d5cab3d0a50",
+    "includes": [
+      "executable",
+      "source",
+      "Member 0 walkthrough",
+      "checksums"
+    ]
+  },
+  "operation": "CAPTURE -> CONSERVE -> BOOTGRAPH -> NANOMORPH -> WINDOWS_BOOT_PIP -> MARATHON -> RETURN",
+  "picture_in_picture": {
+    "name": "Windows Boot Correspondent View",
+    "standing": "H:H_CONSERVED_PICTURE_IN_PICTURE; LIVE_BOOT_FRAMEBUFFER_CAPTURE_OPEN",
+    "initial_mode": "RECONSTRUCTED_FROM_CONSERVED_BOOT_TOPOLOGY",
+    "source_tether": "PIP record carries the boot capture source_root_sha256.",
+    "files": [
+      "WINDOWS_BOOT_PIP.json",
+      "WINDOWS_BOOT_PIP.txt"
+    ],
+    "engagement_fabric": "Native H:H Member 0 orchestrator window includes the PIP as a persistent correspondent panel.",
+    "invariants": [
+      "WINDOWS_REMAINS_WINDOWS",
+      "HH_REMAINS_HH",
+      "PIP_VIEW_NE_SOURCE_BOOT_BYTES",
+      "RECONSTRUCTED_VIEW_NE_LIVE_FRAMEBUFFER_CAPTURE",
+      "SOURCE_ROOT_TETHERS_VIEW_TO_CAPTURE"
+    ]
+  },
+  "non_mutation_boundary": [
+    "NO_BOOT_ORDER_CHANGE",
+    "NO_BCD_IMPORT_SET_OR_DELETE",
+    "NO_SECURE_BOOT_CHANGE",
+    "NO_BITLOCKER_SUSPEND_OR_CHANGE",
+    "EFI_SYSTEM_PARTITION_TEMPORARY_READ_COPY_MOUNT_ONLY"
+  ],
+  "next_acceptance": "Member 0 executes candidate, enters as Member 0, captures boot ecology, observes Windows Boot Correspondent View inside native H:H surface, and returns the generated BOOT ECOLOGY RETURN. Live direct-boot framebuffer correspondence remains separately OPEN."
+}
