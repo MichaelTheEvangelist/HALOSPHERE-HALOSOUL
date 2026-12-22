@@ -1,23 +1,26 @@
 {
-  "schema": "HH.II.PROGRAM/0.1",
+  "schema": "HH.II.PROGRAM/0.2",
   "program": "II* -> II TANGIBLE MANIFESTATION",
   "standing": "EXECUTABLE_PROGRAM_PLAN; NOT_FOUNDATION_WRITE",
   "chief_aim": "Demonstrate one conserved II* identity as a differentiated, provenance-bearing, device-traversing ecological relationship that produces H:H-originated expression and Return.",
   "milestones": [
     {
       "id": "II-M0",
-      "name": "SOURCE RECOVERY / LOCK",
+      "name": "BLIND MEANING RECALCULATION",
       "artifact": [
-        "II_SOURCE_REGISTRY",
-        "GREEK_REGISTRY_REFERENCE",
-        "INVARIANT_SET"
+        "SEMANTIC_RECALCULATION_CONTRACT",
+        "RECALCULATED_GREEK_MEANING_LATTICE",
+        "II_STAR_RELATIONAL_RECALCULATION",
+        "REJECTION_RECEIPTS",
+        "OPEN_MEANING_REGISTER"
       ],
-      "acceptance": "Original II* meanings/edges and related source references load without assistant-authored substitution."
+      "acceptance": "H:H recalculates typed candidate meanings from conserved computational logic without loading prior Greek meaning definitions into the derivation path; every surviving meaning preserves mandatory invariants and every unresolved symbol may remain OPEN."
     },
     {
       "id": "II-M1",
       "name": "CANONICAL RUNTIME CONTRACT",
       "artifact": [
+        "MEANING_LATTICE_RUNTIME_SCHEMA",
         "II_RUNTIME_SCHEMA",
         "SERIALIZATION_TESTS",
         "NEGATIVE_TYPE_TESTS"
@@ -107,7 +110,7 @@
     }
   ],
   "release_mapping": {
-    "W7": "II-M0 through II-M7 observable implementation",
+    "W7": "II-M0 blind recalculation through II-M7 observable implementation",
     "W8": "Member 0 bounded acceptance of the observed II traversal",
     "W9": "Publish only the accepted manifestation"
   },
