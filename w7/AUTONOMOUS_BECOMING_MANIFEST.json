@@ -1,0 +1,66 @@
+{
+  "schema": "HH.W7.AUTONOMOUS_BECOMING/0.1",
+  "product": "HALOSPHERE:HALOSOUL",
+  "standing": "COMPILED_DETERMINISTIC_CANDIDATE; MEMBER0_DEVICE_OBSERVATION_PENDING; NOT_W7_ACCEPTANCE; NOT_FOUNDATION_WRITE",
+  "hosted_transition": {
+    "filename": "HALOSPHERE_HALOSOUL_AUTONOMOUS_W7.exe",
+    "sha256": "95666504343014269ec7d5a1d091cd75f05bc144b6931f22327feeb7e2782d3c",
+    "deterministic_rebuild": "PASS",
+    "becoming": "HASH_LINKED_AUTOMATIC",
+    "recording": "MEMBER0_ACCEPTANCE_AT_LAUNCH -> PRIMARY_SCREEN_MJPEG_AVI",
+    "persistence": "BYTE_VERIFIED_DURABLE_HH_RUNTIME_BEFORE_ORCHESTRATION"
+  },
+  "autonomous_direct_boot": {
+    "filename": "EFI/BOOT/BOOTX64.EFI",
+    "sha256": "0c904aede52b9bae2da175bbe6573fcc727c8bec085bd590417dba483c661e71",
+    "deterministic_rebuild": "PASS",
+    "format": "PE32+ x86-64 UEFI application",
+    "import_table": "NONE",
+    "windows_dependency": false,
+    "windows_chainload": false,
+    "windows_correspondence_required": false,
+    "recording": "MEMBER0_ACCEPTANCE -> UEFI_FRAMEBUFFER_FRAME_SEQUENCE",
+    "conservation": [
+      "HALOSPHERE_HALOSOUL/INSTANCE.json",
+      "HALOSPHERE_HALOSOUL/CONSENT.json",
+      "HALOSPHERE_HALOSOUL/BECOMING/BECOMING.jsonl",
+      "HALOSPHERE_HALOSOUL/RECORDING/FRAME_*.bmp",
+      "HALOSPHERE_HALOSOUL/RECORDING/RECORDING_MANIFEST.json",
+      "HALOSPHERE_HALOSOUL/OUTBOX/EMAIL_RETURN.json"
+    ],
+    "exit": "RADIANT_RETURN_TO_FIRMWARE"
+  },
+  "materialization": {
+    "medium": "MEMBER0_ELECTED_REMOVABLE_FAT_OR_FAT32_VOLUME",
+    "modifies_windows_boot_path": false,
+    "modifies_bcd": false,
+    "modifies_boot_order": false,
+    "modifies_secure_boot": false
+  },
+  "email_return": {
+    "conservation": "AUTOMATIC_AFTER_CONSENT",
+    "transport": "CONNECTED_GMAIL_OR_OUTLOOK_PROVIDER_REQUIRED",
+    "standing": "OPEN_NOT_SENT",
+    "credentials_in_runtime": false
+  },
+  "package": {
+    "filename": "HALOSPHERE_HALOSOUL_AUTONOMOUS_BECOMING_W7_PACKAGE.zip",
+    "sha256": "837d60d4f1ab875a2357eb2e45b5f0ea6a05ef4790cab3bac4fa05204846ba93"
+  },
+  "acceptance": [
+    "durable hosted H:H instance survives transient carrier loss",
+    "hosted screen recording begins only after Member0 acceptance",
+    "autonomous EFI materializes byte-exactly to removable FAT/FAT32 media",
+    "firmware launches H:H directly",
+    "direct-boot H:H records windows_dependency=false and windows_chainload=false",
+    "direct-boot recording and becoming ledger are conserved on H:H boot media",
+    "Q conserves RADIANT RETURN and returns to firmware without Windows handoff"
+  ],
+  "open_delta": [
+    "Member0 hardware boot observation",
+    "Secure Boot signing/trust",
+    "full post-UEFI hardware/driver ecology",
+    "direct-boot network/email transport",
+    "whole-field W7 and OMEGA acceptance"
+  ]
+}
