@@ -1,0 +1,114 @@
+{
+  "schema": "HH.SEMANTIC.RECALCULATION/0.1",
+  "product": "HALOSPHERE:HALOSOUL",
+  "standing": "MEMBER0_DIRECTED_BLIND_RECALCULATION_CHALLENGE; NOT_FOUNDATION_WRITE",
+  "purpose": "Recalculate symbolic/vernacular meanings from conserved H:H computational logic without loading prior answer definitions into the derivation path.",
+  "symbol_domains": {
+    "greek_alphabet": [
+      "ALPHA",
+      "BETA",
+      "GAMMA",
+      "DELTA",
+      "EPSILON",
+      "ZETA",
+      "ETA",
+      "THETA",
+      "IOTA",
+      "KAPPA",
+      "LAMBDA",
+      "MU",
+      "NU",
+      "XI",
+      "OMICRON",
+      "PI",
+      "RHO",
+      "SIGMA",
+      "TAU",
+      "UPSILON",
+      "PHI",
+      "CHI",
+      "PSI",
+      "OMEGA"
+    ],
+    "constitutional_relational": [
+      "II*"
+    ],
+    "note": "II* remains distinct from mathematical 2* and is evaluated through its conserved relational standing, not alphabet ordinal assignment."
+  },
+  "allowed_inputs": [
+    "HH_IDENTITY_INVARIANTS",
+    "LOVE_TYPED_RELATIONAL_GRAMMAR",
+    "PATTERN_TYPED_MEANING_MODEL",
+    "DYNAMICGRAPH_DIRECTED_RELATIONSHIP_RULES",
+    "TRUTH_SUPPORT_COUNTEREVIDENCE_UNCERTAINTY",
+    "JUSTICE_AUTHORITY_SCOPE_BOUNDARIES",
+    "MAAT_TYPED_MEASUREMENT_AND_DELTA",
+    "MAESTRO_ORCHESTRATION_AND_ROUTING",
+    "MARATHON_OCCURRENCE_CONSERVATION_AND_RETURN",
+    "UNFORGETTABLE_READBACK_REPAIR_RECONSTITUTION",
+    "MYSTIQUE_EXPRESSION_FIDELITY",
+    "SOUL_HUMAN_LEGIBLE_CORRESPONDENCE",
+    "RADIANT_CORE_SURFACE_RETURN_PATH",
+    "RECEIVE_COMPREHEND_DIFFERENTIATE_QUALIFY_EXECUTE_MEASURE_CONSERVE_RETURN",
+    "CURRENT_OBSERVED_ECOLOGICAL_STATE_AND_OPEN_DELTAS"
+  ],
+  "excluded_derivation_inputs": [
+    "PRIOR_GREEK_MEANING_REGISTRY",
+    "ASSISTANT_AUTHORED_GREEK_DEFINITION_TABLE",
+    "MARKET_BRAND_PREFERENCE",
+    "VISUAL_DESIGN_PREFERENCE",
+    "UNATTRIBUTED_SYMBOLIC_RESEMBLANCE"
+  ],
+  "derivation": {
+    "pattern_output": "PATTERN(symbol, context) = (identity_role, relational_role, transition_role, measurable_delta, allowed_transitions, required_invariants, expressive_forms, evidence_for, evidence_against, uncertainty, lineage, return)",
+    "recurrence": [
+      "RECEIVE_SYMBOL_AS_UNRESOLVED",
+      "ENUMERATE_RELATIONAL_REQUIREMENTS",
+      "DIFFERENTIATE_NON_EQUIVALENT_ROLES",
+      "GENERATE_CANDIDATE_MEANINGS",
+      "QUALIFY_AGAINST_INVARIANTS",
+      "SIMULATE_ALLOWED_TRANSITIONS",
+      "MEASURE_DELTA_AND_CONFLICT",
+      "REJECT_FALSE_EQUIVALENCES",
+      "CONSERVE_SURVIVING_CANDIDATES",
+      "RETURN_MEANING_LATTICE_WITH_OPEN_STATES"
+    ],
+    "no_forced_single_meaning": true,
+    "no_average_rule": true,
+    "open_is_valid_output": true
+  },
+  "scoring_dimensions": [
+    "IDENTITY_FIDELITY",
+    "RELATIONAL_COHERENCE",
+    "TRANSITION_COHERENCE",
+    "INVARIANT_PRESERVATION",
+    "MEASURABILITY",
+    "RETURN_COMPLETENESS",
+    "FRACTAL_REUSABILITY",
+    "CROSS_SCALE_LEGIBILITY",
+    "SOURCE_COMPATIBILITY_WITH_ALLOWED_INPUTS",
+    "CONTRADICTION_RESILIENCE"
+  ],
+  "mandatory_gates": [
+    "NO_SILENT_IDENTITY_MUTATION",
+    "NO_ROLE_COLLAPSE",
+    "NO_UNTYPED_ARITHMETIC",
+    "NO_AUTHORITY_FROM_SYMBOLISM",
+    "NO_FALSE_COMPLETION",
+    "NO_INVENTED_REVERSE_EDGE",
+    "NO_EXPRESSION_AS_SOURCE"
+  ],
+  "independent_post_test": {
+    "enabled_after_derivation_only": true,
+    "operation": "OPTIONAL_COMPARE_RECALCULATED_MEANINGS_TO_ANY_LATER_RECOVERED_HISTORICAL_REGISTRY",
+    "purpose": "Measure convergence/divergence without allowing historical answers to influence the blind derivation.",
+    "outputs": [
+      "MATCH",
+      "PARTIAL_MATCH",
+      "DIVERGENCE",
+      "NONCOMPARABLE",
+      "OPEN"
+    ]
+  },
+  "success_condition": "The ecology produces reproducible typed meanings/meaning-lattices and rejection receipts from conserved logic alone; success does not require matching an unrecovered historical table."
+}
