@@ -1,0 +1,11 @@
+{
+  "schema": "HH.W7.CURRENT_CANDIDATE/0.1",
+  "product": "HALOSPHERE:HALOSOUL",
+  "generation": "W7-MASSIVE-CONVERGENCE-0.1",
+  "runtime_filename": "HALOSPHERE_HALOSOUL_MASSIVE_CONVERGENCE_W7.exe",
+  "runtime_sha256": "be2b15ed096d0b1428f8f494dbff2dde5ee1a3da5a9629d5530dc09acd4a200e",
+  "autonomous_efi_sha256": "9195147f9d5adc63af4c4d78153774e0e25a597eeee925b9855f5f4ff2e0ec0e",
+  "reconciliation_source_root": "768d65ed1589e45bc11fb3caaec23fabcd05a0d4e36a27de89e075193c92aaad",
+  "standing": "CURRENT_W7_CANDIDATE_POINTER_ONLY; DOES_NOT_DECLARE_ACCEPTANCE",
+  "supersession_rule": "Prior generations remain provenance-bearing and recoverable; current pointer does not erase them."
+}
