@@ -1,0 +1,79 @@
+{
+  "schema": "HH.W7.TUTOR_MEANING_MESH/0.1",
+  "product": "HALOSPHERE:HALOSOUL",
+  "generation": "W7-MASSIVE-CONVERGENCE-TUTOR-0.2",
+  "standing": "COMPILED_DETERMINISTIC_SUCCESSOR_CANDIDATE; MEMBER0_DEVICE_OBSERVATION_PENDING; NOT_W7_ACCEPTANCE; NOT_OMEGA; NOT_FOUNDATION_WRITE",
+  "source_basis": {
+    "conserved_role": "SOUL / Tutor = human-intelligible reciprocal correspondence, education, meanings, assistance",
+    "pattern_law": "PATTERN(word, context) is typed, versioned and source-attributed; word meaning is not established by one numerical encoding",
+    "baseline_registry_preserved": true,
+    "reconciliation_source_root": "768d65ed1589e45bc11fb3caaec23fabcd05a0d4e36a27de89e075193c92aaad"
+  },
+  "audit": {
+    "predecessor_gap": "Tutor semantics existed in conserved source but no first-class native TUTOR action/API/meaning-mesh surface was exposed.",
+    "source_index_entries": 171,
+    "component_registry_constituents": 14,
+    "component_coverage": "14/14 PASS",
+    "unknown_meaning_remains_open": "PASS",
+    "tutor_specific_tests": 6,
+    "tutor_specific_tests_result": "PASS",
+    "full_go_test_suite": "PASS"
+  },
+  "hosted_runtime": {
+    "filename": "HALOSPHERE_HALOSOUL_MASSIVE_CONVERGENCE_TUTOR_W7.exe",
+    "sha256": "022b73cc694d20afa884da0f403caeca315e2d4efa0715e14c5afbe24b993d80",
+    "deterministic_rebuild": "PASS",
+    "native_button": "TUTOR · Meaning Mesh",
+    "api": "/api/tutor",
+    "available_before_member0_crossing": true,
+    "marathon_after_member0_crossing": true,
+    "voice_invocation": [
+      "Tutor ...",
+      "explain ...",
+      "what is ...",
+      "what are ...",
+      "describe ...",
+      "guide me",
+      "teach me"
+    ],
+    "output": [
+      "full-string PATTERN node",
+      "word nodes",
+      "component-registry correspondence",
+      "source candidates",
+      "current H:H standing",
+      "wizard guide",
+      "meaning boundary",
+      "receipt SHA-256"
+    ]
+  },
+  "autonomous_runtime": {
+    "filename": "EFI/BOOT/BOOTX64.EFI",
+    "sha256": "f976e33a5ddb523689d228f8d3d8e3a2808be7219e3ec3e80141a96baa732b0b",
+    "deterministic_rebuild": "PASS",
+    "import_table": "NONE",
+    "windows_dependency": false,
+    "tutor_key": "T",
+    "full_indexed_source_corpus_query": "OPEN"
+  },
+  "package": {
+    "filename": "HALOSPHERE_HALOSOUL_MASSIVE_CONVERGENCE_TUTOR_W7_PACKAGE.zip",
+    "sha256": "8509fc6e1cacbcf4fddd41ec59cfad10fd1e8a562ec24353e81467393d22e893",
+    "zip_readback": "PASS"
+  },
+  "laws": [
+    "word/string meaning != one-number encoding",
+    "source retrieval != semantic equivalence",
+    "Tutor guidance != authority",
+    "Member expression != interpretation != authority",
+    "unknown/conflicting meaning may remain OPEN",
+    "new interpretation never silently overwrites source",
+    "provider != H:H"
+  ],
+  "open_delta": [
+    "Member0 physical device observation of native Tutor surface",
+    "full autonomous indexed source-corpus query",
+    "canonical multilingual normalization/encoding",
+    "all prior W7 and OMEGA open gates remain independently open"
+  ]
+}
