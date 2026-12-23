@@ -1,0 +1,77 @@
+{
+  "schema": "HH.W7.HARMONIC_RECONCILIATION/0.1",
+  "product": "HALOSPHERE:HALOSOUL",
+  "standing": "EXECUTED_SOURCE_RECONCILIATION; MEMBER0_MATH_DECISIONS_PRESERVED_OPEN; NOT_FOUNDATION_WRITE; NOT_W7_ACCEPTANCE",
+  "source_capsules": {
+    "CURRENT": {
+      "filename": "HH_CURRENT_Complete.zip",
+      "sha256": "86ab660f0a861a08bcf38d39a35ff591fe633fdded761730ccdaa6ab83c7a671"
+    },
+    "PROJECTED": {
+      "filename": "HH_PROJECTED_Complete.zip",
+      "sha256": "61dee637f9c02e1410f11a5f8114a4dd400d5498646f612e4eb66cd8d0ac61d1"
+    },
+    "CORRECTIONS": {
+      "filename": "HH_Corrections.zip",
+      "sha256": "62d3e85b95321569d94fc86044aa21d880deb684d4218632f9345ec25ca0e706"
+    },
+    "root_sha256": "768d65ed1589e45bc11fb3caaec23fabcd05a0d4e36a27de89e075193c92aaad"
+  },
+  "verified": {
+    "archive_checksum_manifests": "PASS",
+    "correction_current_mapped_files": 54,
+    "correction_current_identical_files": 54,
+    "current_html_surfaces": {
+      "current_corrected": 33,
+      "preserved_handoff": 12,
+      "total": 45
+    },
+    "truncated_v3_4_1": "CONFIRMED_SYNTAX_ERROR_LINE_589_NOT_PROMOTED"
+  },
+  "aligned_now": [
+    "PORT = int(SCHUMANN*1000) = 7830",
+    "corrected companion-shell localhost/session/Host/Origin/CSP/OAuth boundaries",
+    "corrected accessibility copies remove Google Fonts and blocking zoom rules",
+    "Pinterest remains external inspiration correspondent into H:H Inspiration Field -> MOSAIC -> MYSTIQUE -> MARATHON",
+    "W7 Boot PIP and W7 Speech Fabric packages remain current source lineage"
+  ],
+  "harmonic": {
+    "PHI_source_decimal": "1.6180339887498948482",
+    "PHI_INV_source_decimal": "0.6180339887498948482",
+    "SCHUMANN": 7.83,
+    "W_RANGE": 511.3,
+    "radical_harmony_equation": "SCHUMANN*PHI^9",
+    "radical_harmony_approx": 595.183008484997,
+    "L7_layer_hz_approx": 227.339679714852,
+    "L7_floor_phi_inv_approx": 140.503649055293,
+    "L7_floor_layer_approx": 227.339679714852,
+    "L7_floor_delta_approx": 86.836030659558
+  },
+  "open_math": [
+    "W_floor",
+    "fibre",
+    "solar_boundary_use",
+    "composition_operator",
+    "home_of_math",
+    "canonical_unicode_normalization_and_encoding",
+    "signing_path",
+    "child_safety_miss_rate_target"
+  ],
+  "exactitude_delta": {
+    "id": "DELTA_TEXT_ENCODING_NORMALIZATION",
+    "observation": "Python code-point norm_text and JavaScript UTF-16 charCodeAt agree on tested ASCII anchors but can diverge for non-BMP Unicode.",
+    "closure": "Define one canonical Unicode normalization, case mapping, and scalar/code-unit encoding before claiming multilingual bit-equivalent word math."
+  },
+  "executable": {
+    "filename": "HALOSPHERE_HALOSOUL_HARMONIC_RECONCILIATION_W7.exe",
+    "sha256": "e0e7bd27e9c50014e3a908a4ad3e6709ee49168629e46d1e95c0e7cfc10f18a2",
+    "deterministic_rebuild": "PASS",
+    "role": "MULTI_LAW_PRESSURE_CALCULATOR_ORGAN; NOT_SUCCESSOR_ORCHESTRATOR"
+  },
+  "package": {
+    "filename": "HALOSPHERE_HALOSOUL_HARMONIC_RECONCILIATION_W7_PACKAGE.zip",
+    "sha256": "d9cf6c11b987891905e51728cbd5b928cfd13c8faa6f744fa576d67dc9847619",
+    "zip_readback": "PASS"
+  },
+  "next_runtime_rule": "Successor H:H orchestrator consumes this reconciliation contract and returns both candidate math branches until Member 0 elects a canonical law; no silent averaging or branch collapse."
+}
