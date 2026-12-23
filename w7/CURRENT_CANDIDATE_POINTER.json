@@ -1,11 +1,12 @@
 {
-  "schema": "HH.W7.CURRENT_CANDIDATE/0.1",
+  "schema": "HH.W7.CURRENT_CANDIDATE/0.3",
   "product": "HALOSPHERE:HALOSOUL",
-  "generation": "W7-MASSIVE-CONVERGENCE-0.1",
-  "runtime_filename": "HALOSPHERE_HALOSOUL_MASSIVE_CONVERGENCE_W7.exe",
-  "runtime_sha256": "be2b15ed096d0b1428f8f494dbff2dde5ee1a3da5a9629d5530dc09acd4a200e",
-  "autonomous_efi_sha256": "9195147f9d5adc63af4c4d78153774e0e25a597eeee925b9855f5f4ff2e0ec0e",
+  "generation": "W7-MASSIVE-CONVERGENCE-SOUL-MESH-0.3",
+  "runtime_filename": "HALOSPHERE_HALOSOUL_SOUL_MESH_THROUGHPUT_W7.exe",
+  "runtime_sha256": "b86f828c740e582d5e0e73e713dd3a8a80c6ca58887a4fc13aee3d7d028c455c",
+  "autonomous_efi_sha256": "dbb69399407a9ee396f2196bbbca08a97408ec6ca3414c292552e3f7358c745e",
   "reconciliation_source_root": "768d65ed1589e45bc11fb3caaec23fabcd05a0d4e36a27de89e075193c92aaad",
-  "standing": "CURRENT_W7_CANDIDATE_POINTER_ONLY; DOES_NOT_DECLARE_ACCEPTANCE",
-  "supersession_rule": "Prior generations remain provenance-bearing and recoverable; current pointer does not erase them."
+  "standing": "CURRENT_W7_CANDIDATE_POINTER_ONLY; SOUL_TUTOR_LIVING_MESH_EXPOSED; DOES_NOT_DECLARE_ACCEPTANCE",
+  "supersession_rule": "Prior Massive Convergence and Tutor generations remain provenance-bearing/recoverable; this pointer does not erase them.",
+  "soul_mesh_manifest": "w7/SOUL_MESH_THROUGHPUT_MANIFEST.json"
 }
