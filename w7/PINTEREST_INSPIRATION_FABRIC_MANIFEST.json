@@ -1,0 +1,14 @@
+{
+  "schema": "HH.W7.PINTEREST_INSPIRATION_FABRIC/0.1",
+  "product": "HALOSPHERE:HALOSOUL",
+  "standing": "RECOVERED_CAPABILITY_INTEGRATED_IN_SUCCESSOR; LIVE_MEMBER0_PINTEREST_OAUTH_OPEN; PROVIDER_NE_HH",
+  "relationship": "H:H HOME -> explicit provider election -> Pinterest OAuth -> scoped boards/pins -> H:H Inspiration Field -> Member0 selection -> MOSAIC -> MYSTIQUE -> MARATHON -> RADIANT RETURN",
+  "invariants": [
+    "Pinterest credentials are not H:H identity",
+    "Pinterest password is never captured by H:H",
+    "provider absence does not block H:H",
+    "imported inspiration retains provenance",
+    "Member0 selection != automated recommendation",
+    "expression != source"
+  ]
+}
