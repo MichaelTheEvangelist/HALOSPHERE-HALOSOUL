@@ -1,0 +1,76 @@
+{
+  "schema": "HH.W7.MASSIVE_CONVERGENCE/0.1",
+  "product": "HALOSPHERE:HALOSOUL",
+  "generation": "W7-MASSIVE-CONVERGENCE-0.1",
+  "standing": "COMPILED_DETERMINISTIC_SUCCESSOR_CANDIDATE; MEMBER0_DEVICE_OBSERVATION_PENDING; NOT_W7_ACCEPTANCE; NOT_OMEGA; NOT_FOUNDATION_WRITE",
+  "runtime": {
+    "filename": "HALOSPHERE_HALOSOUL_MASSIVE_CONVERGENCE_W7.exe",
+    "sha256": "be2b15ed096d0b1428f8f494dbff2dde5ee1a3da5a9629d5530dc09acd4a200e",
+    "format": "PE32+ Windows GUI x86-64",
+    "deterministic_rebuild": "PASS",
+    "durable_instance": "CONTENT_HASHED_LOCAL_RUNTIME_RELAUNCH"
+  },
+  "autonomous": {
+    "filename": "EFI/BOOT/BOOTX64.EFI",
+    "sha256": "9195147f9d5adc63af4c4d78153774e0e25a597eeee925b9855f5f4ff2e0ec0e",
+    "format": "PE32+ EFI application x86-64",
+    "deterministic_rebuild": "PASS",
+    "import_table": "NONE",
+    "windows_dependency": false,
+    "generation_view_key": "C",
+    "speech_view_key": "V"
+  },
+  "package": {
+    "filename": "HALOSPHERE_HALOSOUL_MASSIVE_CONVERGENCE_W7_PACKAGE.zip",
+    "sha256": "4b9489bde030b5bacc70a5ae88e1e81d2b5a1fb08d9d9039e655f280e2acd4f8",
+    "zip_readback": "PASS"
+  },
+  "reconciliation": {
+    "root_sha256": "768d65ed1589e45bc11fb3caaec23fabcd05a0d4e36a27de89e075193c92aaad",
+    "CURRENT": "86ab660f0a861a08bcf38d39a35ff591fe633fdded761730ccdaa6ab83c7a671",
+    "PROJECTED": "61dee637f9c02e1410f11a5f8114a4dd400d5498646f612e4eb66cd8d0ac61d1",
+    "CORRECTIONS": "62d3e85b95321569d94fc86044aa21d880deb684d4218632f9345ec25ca0e706",
+    "mapped_corrections_already_current": 54
+  },
+  "integrated_capabilities": [
+    "durable local H:H instance identity",
+    "generation/source-root legibility",
+    "Speech Fabric; voice first-class",
+    "always-accessible H:H digital keyboard",
+    "MOSAIC multimodal correspondence",
+    "MARATHON becoming ledger",
+    "Member-elected hosted screen recording",
+    "local file conservation + reassembly",
+    "boot ecology capture + Windows boot correspondent PIP",
+    "autonomous H:H UEFI materialization",
+    "harmonic multi-law pressure calculator inside orchestrator",
+    "Pinterest inspiration-correspondent standing inside MOSAIC/MYSTIQUE"
+  ],
+  "math": {
+    "derived_port": 7830,
+    "radical_harmony_approx": 595.183008484997,
+    "L7_W_floor_phi_inv_approx": 140.503649055293,
+    "L7_W_floor_layer_approx": 227.339679714852,
+    "canonical_election": "OPEN",
+    "unicode_exactitude": "OPEN_CANONICAL_NORMALIZATION_ENCODING"
+  },
+  "observed_prior_evidence": [
+    "Boot PIP bounded behavior MEMBER_WITNESSED_PASS",
+    "SmartScreen/download carrier removal TRACE_SUPPORTED + MEMBER_WITNESSED",
+    "Durable Speech Fabric successor relaunch OBSERVED",
+    "Harmonic archive reconciliation/checksums PASS"
+  ],
+  "open_delta": [
+    "Member0 canonical election: W_floor/fibre/solar/composition/home-of-math",
+    "canonical Unicode normalization/encoding",
+    "physical autonomous boot observation and Secure Boot signing/trust",
+    "autonomous native microphone/ASR",
+    "encrypted native mobile correspondence + Return",
+    "protected MARATHON custody/recovery/encryption",
+    "reproductive Member Pod lifecycle",
+    "child-safety miss-rate target",
+    "W7 acceptance",
+    "whole-field OMEGA"
+  ],
+  "acceptance_rule": "No averaging. No OPEN condition becomes PASS without scoped executed/observed evidence."
+}
