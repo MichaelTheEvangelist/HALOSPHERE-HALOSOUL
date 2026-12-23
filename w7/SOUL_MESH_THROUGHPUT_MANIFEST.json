@@ -1,0 +1,94 @@
+{
+  "schema": "HH.W7.SOUL_MESH_THROUGHPUT/0.1",
+  "product": "HALOSPHERE:HALOSOUL",
+  "generation": "W7-MASSIVE-CONVERGENCE-SOUL-MESH-0.3",
+  "standing": "COMPILED_DETERMINISTIC_SUCCESSOR_CANDIDATE; MEMBER0_DEVICE_OBSERVATION_PENDING; NOT_W7_ACCEPTANCE; NOT_OMEGA; NOT_FOUNDATION_WRITE",
+  "runtime": {
+    "filename": "HALOSPHERE_HALOSOUL_SOUL_MESH_THROUGHPUT_W7.exe",
+    "sha256": "b86f828c740e582d5e0e73e713dd3a8a80c6ca58887a4fc13aee3d7d028c455c",
+    "deterministic_rebuild": "PASS",
+    "format": "PE32+ Windows GUI x86-64"
+  },
+  "autonomous": {
+    "filename": "EFI/BOOT/BOOTX64.EFI",
+    "sha256": "dbb69399407a9ee396f2196bbbca08a97408ec6ca3414c292552e3f7358c745e",
+    "deterministic_rebuild": "PASS",
+    "format": "PE32+ EFI application x86-64",
+    "import_table": "NONE",
+    "windows_dependency": false,
+    "keys": {
+      "convergence": "C",
+      "speech": "V",
+      "tutor": "T",
+      "soul_mesh": "S"
+    }
+  },
+  "package": {
+    "filename": "HALOSPHERE_HALOSOUL_SOUL_MESH_THROUGHPUT_W7_PACKAGE.zip",
+    "sha256": "4d0dd72172d2af2126e7623e014c8df875b910bd635a2d3500067ff0538b94bd",
+    "entries": 74,
+    "zip_readback": "PASS"
+  },
+  "source": {
+    "file_count": 64,
+    "checksum_manifest_sha256": "5f4497c652b2355954b0692f454906c805083f6a54c1d46fbd5baa9f2891326a",
+    "reconciliation_source_root": "768d65ed1589e45bc11fb3caaec23fabcd05a0d4e36a27de89e075193c92aaad"
+  },
+  "reconciled_obstructions": [
+    {
+      "id": "SM-STATIC-INDEX",
+      "standing": "CLOSED_LOCAL",
+      "closure": "SOUL/Tutor living index rebuilds from immutable pack + new MARATHON events + latest Member-elected conserved text custody; new MARATHON admission is retrievable without restart."
+    },
+    {
+      "id": "SM-EVENT-BUS",
+      "standing": "CLOSED_LOCAL_TYPED_BUS",
+      "closure": "Typed in-process mesh events with named subscribers, bounded buffers and backpressure-drop accounting; network/device bus remains separate."
+    },
+    {
+      "id": "SM-HHA-HHB",
+      "standing": "CLOSED_DECLARED_ENVELOPE",
+      "closure": "Declared finite correspondence envelope survives H:Ha projection and H:Hb reconstruction with exact hash equality; universal semantic inversion remains OPEN."
+    },
+    {
+      "id": "SM-FORM-PARITY",
+      "standing": "CLOSED_CURRENT_ACTION_SET",
+      "closure": "Native and web FORM expose Tutor, SOUL Mesh, Convergence, Harmonic pressure, Inspiration/MOSAIC and MARATHON inspection."
+    },
+    {
+      "id": "SM-EXPORT-AFFORDANCE",
+      "standing": "CLOSED",
+      "closure": "Session-qualified local omega.hhx export returns exact embedded bytes; stale fixed-port export is no longer active."
+    }
+  ],
+  "protective_gates_retained": [
+    "explicit Member consent/election",
+    "no invented reverse edge",
+    "Provider != H:H",
+    "Tutor/translation != authority",
+    "Return != silent Foundation write",
+    "no arbitrary filesystem background indexing"
+  ],
+  "open_delta": [
+    "SM-SEMANTIC-GRAPH: full semantic/counterevidence DYNAMICgraph beyond lexical/source retrieval",
+    "SM-CROSS-DEVICE: encrypted authenticated mobile/device mesh",
+    "SM-MEMBER-PODS: consented enrollment/invitation/revocation",
+    "SM-AUTONOMOUS-SOUL: native microphone/ASR and network/TLS",
+    "SM-MARATHON-CUSTODY: encrypted/authenticated custody + backup/restore",
+    "SM-UNICODE: canonical multilingual normalization/case/encoding",
+    "W7 acceptance",
+    "whole-field OMEGA"
+  ],
+  "tests": [
+    "go test ./... PASS",
+    "new MARATHON source becomes Tutor-retrievable without restart",
+    "Member-elected conserved text enters living index after custody hash verification",
+    "H:Ha/H:Hb declared envelope round-trip exactness",
+    "web FORM current-capability endpoint parity",
+    "omega.hhx source export byte equality",
+    "typed mesh bus fanout",
+    "deterministic Windows x64 rebuild",
+    "deterministic autonomous EFI rebuild; no import table"
+  ],
+  "completion_rule": "No averaging. Local closure does not imply external/device/whole-field closure."
+}
