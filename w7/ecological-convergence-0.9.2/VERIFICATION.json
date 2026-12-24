@@ -1,0 +1,32 @@
+{
+  "standing": "TESTED_BOUNDED_LOCAL_IMPLEMENTATION_NOT_MEMBER_ACCEPTANCE",
+  "go_tests_passed": 42,
+  "go_suite": "PASS",
+  "c_go_interoperability": "PASS",
+  "windows_deterministic_rebuild": "PASS",
+  "efi_deterministic_rebuild": "PASS",
+  "javascript_syntax": "PASS",
+  "live_runtime": {
+    "standing": "SYNTHETIC_LOCAL_LINUX_RUNTIME_NOT_MEMBER_DEVICE",
+    "checks": {
+      "live_catalogue": "PASS",
+      "all_three_exact_exports": "PASS",
+      "typed_tutor_return": "PASS",
+      "browser_interaction": "OPEN_ENVIRONMENT_ADMINISTRATOR_BLOCKED_LOOPBACK_NAVIGATION",
+      "explicit_comparison_conservation": "PASS",
+      "control_hold_resume": "PASS",
+      "eq8_supplement_source_root": "PASS",
+      "control_assumed_before_engagement": "PASS",
+      "restart_and_exact_comparison_receipt": "PASS",
+      "preserved_pack_sha256": "e6099f18241d3b9e2204c8819ce88481af47cedfa1ed5b0fd744f9f03bc642f3"
+    },
+    "comparison_receipt": "e9f39fa947da19b24f18dc8eba732e401d3834d6709f4cc49e85b3984c91c4ba"
+  },
+  "source_integrity": "PASS",
+  "browser_visual": "OPEN_ADMINISTRATOR_BLOCKED",
+  "physical_windows_boot": "OPEN",
+  "physical_efi_boot": "OPEN",
+  "polyglot_source_examples": "PRESERVED_NOT_EXECUTED",
+  "original_seed_unchanged": true,
+  "throughline_unchanged": true
+}
