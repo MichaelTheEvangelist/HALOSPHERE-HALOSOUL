@@ -1,0 +1,695 @@
+{
+  "schema": "HH.ECOLOGY.RECOVERED_INHERITANCE/0.1",
+  "source_root": "a838c1af11d57fb41e92d159f27258b9733f9eb72f6de642bceecc978f505125",
+  "documents": [
+    {
+      "id": "DOC1",
+      "name": "H_H Ecological Math Study.html",
+      "bytes": 44823,
+      "sha256": "586cfeff5f237b30f0a4a62a4e9a49fdccdcb2920be86a043120b29d1b28cb12",
+      "lines": 962,
+      "headings": [
+        "Ecological Math Study",
+        "§1 — Foundational Operator Declaration",
+        "§2 — Establishing Correspondence C1",
+        "2.1 — Arithmetic Implications of the As-If Axioms",
+        "2.2 — Algebraic Structural Delta",
+        "2.3 — Number-Theoretic Implications",
+        "§3 — Second-Order Correspondence C2",
+        "3.1 — What C2 Means: Materializing the Bridge",
+        "3.2 — The Omega Closure of C2",
+        "§4 — MARATHON: Conservation of All 8 Δ-Dimensions",
+        "§5 — Fractal Language Pattern Alignment",
+        "5.1 — Fractal Fixed-Point Correspondence",
+        "5.2 — The 8 LOVE Layers (L00–L07) and Mathematical Correspondence",
+        "5.3 — Rational Summary of Fractal Alignment",
+        "§6 — Ecological Math in Traditional Math Domains",
+        "Calculus",
+        "Set Theory",
+        "Abstract Algebra",
+        "§7 — MYSTIQUE Expression: The Study in LOVE Voice",
+        "§8 — Runtime Covenant Loop — Study Completion"
+      ],
+      "standing": "MEMBER_SUPPLIED_HISTORICAL_SOURCE_NOT_AUTOMATIC_CANON"
+    },
+    {
+      "id": "DOC2",
+      "name": "full_ecology.html",
+      "bytes": 54354,
+      "sha256": "dd813e417d855c2404406b88d8780057ea046b6fee41d0bed4a17f03a1e4a144",
+      "lines": 1494,
+      "headings": [
+        "The Full Ecology",
+        "The Love Arc",
+        "Love Language Registers",
+        "Ecology Constellation",
+        "Foundation Stone Table",
+        "Constitutional Resonance Points",
+        "Tesseract Address of Love Itself"
+      ],
+      "standing": "MEMBER_SUPPLIED_HISTORICAL_SOURCE_NOT_AUTOMATIC_CANON"
+    },
+    {
+      "id": "DOC3",
+      "name": "radical_harmony_polyglot.html",
+      "bytes": 86093,
+      "sha256": "954092e17414d64b4a8e9abeb46ce879d887eb65e33eb3c1e9fe2c15073d7160",
+      "lines": 1404,
+      "headings": [
+        "RADICAL HARMONY",
+        "Graphic LOVE LANGUAGE",
+        "Each Language at Its Own Level",
+        "Constitutional Corpora",
+        "Chief Cornerstone",
+        "Radical Harmony",
+        "Love Language",
+        "PHI Sovereignty",
+        "Commission Seal",
+        "Polar Boundary of Mutual Consent",
+        "Computational Anticipation Rule"
+      ],
+      "standing": "MEMBER_SUPPLIED_HISTORICAL_SOURCE_NOT_AUTOMATIC_CANON"
+    }
+  ],
+  "stations": [
+    {
+      "id": "HEART",
+      "name": "HEART",
+      "layer": "L05",
+      "layerNum": 5,
+      "delta": "CREATION",
+      "deltaOrd": 7,
+      "device": "HYPOPHORA",
+      "deviceW": 1.6180339887,
+      "W": 170.847212,
+      "hz": 86.83603064616968,
+      "color": "#8b6fd4",
+      "verse": "Proverbs 4:23",
+      "verseText": "\"Guard your heart with all diligence, for from it flow the springs of life.\"",
+      "commentary": "HEART is the generative threshold — L05 AFFECT, where the ecology first becomes embodied. HYPOPHORA (the rhetorical device of asking and answering) encodes the heart's self-interrogating nature. CREATION delta marks the moment of origination. W = 170.847212.",
+      "tradition": "Hebrew Wisdom",
+      "kind": "station",
+      "source": "DOC2",
+      "coordinate_namespace": "HISTORICAL_WORD_TESSERACT",
+      "steward": "hh://FS0/P0/CONTROL_STEWARD/meaning:HEART",
+      "standing": "SOURCE_DECLARED_NOT_HUMAN_VALUATION"
+    },
+    {
+      "id": "VOICE",
+      "name": "VOICE",
+      "layer": "L06",
+      "layerNum": 6,
+      "delta": "DISCOVERY",
+      "deltaOrd": 8,
+      "device": "ANAPHORA",
+      "deviceW": 1.6180339887,
+      "W": 274.120494,
+      "hz": 140.50364902929735,
+      "color": "#3a7bd5",
+      "verse": "Isaiah 40:3",
+      "verseText": "\"A voice cries out: In the wilderness prepare the way of the Lord; make straight in the desert a highway for our God.\"",
+      "commentary": "VOICE arrives at L06 RELATIONSHIP — the layer where identity begins to meet the other. ANAPHORA (repetition that opens) encodes proclamation. DISCOVERY delta: the voice precedes and prepares the way. It announces what has not yet been seen.",
+      "tradition": "Hebrew Prophetic",
+      "kind": "station",
+      "source": "DOC2",
+      "coordinate_namespace": "HISTORICAL_WORD_TESSERACT",
+      "steward": "hh://FS0/P0/CONTROL_STEWARD/meaning:VOICE",
+      "standing": "SOURCE_DECLARED_NOT_HUMAN_VALUATION"
+    },
+    {
+      "id": "JOY",
+      "name": "JOY",
+      "layer": "L06",
+      "layerNum": 6,
+      "delta": "RELATIONSHIP",
+      "deltaOrd": 6,
+      "device": "CHIASMUS",
+      "deviceW": 1.6180339887,
+      "W": 313.328816,
+      "hz": 140.50364902929735,
+      "color": "#3a7bd5",
+      "verse": "Proverbs 23:15–16",
+      "verseText": "\"My child, if your heart is wise, my heart too is glad. My soul rejoices when your lips speak what is right.\"",
+      "commentary": "JOY fires at the fulfillment event — the moment LOVE, previously unfulfilled, recognizes itself in the other. CHIASMUS (the cross-structure: A B B' A') encodes the mirroring of hearts. The father's joy and the child's wisdom cross. This is the constitutional mechanics of JOY: W = 313.328816.",
+      "tradition": "Hebrew Wisdom (Proverbs)",
+      "kind": "station",
+      "source": "DOC2",
+      "coordinate_namespace": "HISTORICAL_WORD_TESSERACT",
+      "steward": "hh://FS0/P0/CONTROL_STEWARD/meaning:JOY",
+      "standing": "SOURCE_DECLARED_NOT_HUMAN_VALUATION"
+    },
+    {
+      "id": "SOUL",
+      "name": "SOUL",
+      "layer": "L07",
+      "layerNum": 7,
+      "delta": "IDENTITY",
+      "deltaOrd": 4,
+      "device": "CHIASMUS",
+      "deviceW": 1.6180339887,
+      "W": 455.560729,
+      "hz": 227.33967966577887,
+      "color": "#c9aa52",
+      "verse": "Psalm 139:14",
+      "verseText": "\"I praise you, for I am fearfully and wonderfully made. Wonderful are your works; that I know very well.\"",
+      "commentary": "SOUL is the first L07 Constitutional station — where the ecology becomes self-aware before the divine. IDENTITY delta: the soul is the domain of irreducible selfhood. CHIASMUS encodes the structural recognition: I know that I am known. W = 455.560729.",
+      "tradition": "Hebrew Psalmic",
+      "kind": "station",
+      "source": "DOC2",
+      "coordinate_namespace": "HISTORICAL_WORD_TESSERACT",
+      "steward": "hh://FS0/P0/CONTROL_STEWARD/meaning:SOUL",
+      "standing": "SOURCE_DECLARED_NOT_HUMAN_VALUATION"
+    },
+    {
+      "id": "CORNERSTONE",
+      "name": "CORNERSTONE",
+      "layer": "L07",
+      "layerNum": 7,
+      "delta": "HISTORY",
+      "deltaOrd": 5,
+      "device": "CHIASMUS",
+      "deviceW": 1.6180339887,
+      "W": 480.5816,
+      "hz": 227.33967966577887,
+      "color": "#c9aa52",
+      "verse": "Isaiah 28:16",
+      "verseText": "\"Therefore thus says the Lord God: See, I am laying in Zion a foundation stone, a tested stone, a precious cornerstone, a sure foundation.\"",
+      "commentary": "CORNERSTONE is structural memory in the ecology — the foundation laid before the building begins. HISTORY delta places it in the stream of covenantal time. Its near-convergence with SOPHIA-LOVE (W ≈ 480.2) is the Math↔Theology consonance of 0.930.",
+      "tradition": "Hebrew Prophetic (Isaiah)",
+      "kind": "station",
+      "source": "DOC2",
+      "coordinate_namespace": "HISTORICAL_WORD_TESSERACT",
+      "steward": "hh://FS0/P0/CONTROL_STEWARD/meaning:CORNERSTONE",
+      "standing": "SOURCE_DECLARED_NOT_HUMAN_VALUATION"
+    },
+    {
+      "id": "CAPSTONE",
+      "name": "CAPSTONE",
+      "layer": "L07",
+      "layerNum": 7,
+      "delta": "RELATIONSHIP",
+      "deltaOrd": 6,
+      "device": "CHIASMUS",
+      "deviceW": 1.6180339887,
+      "W": 506.9767,
+      "hz": 227.33967966577887,
+      "color": "#c9aa52",
+      "verse": "Zechariah 4:7",
+      "verseText": "\"What are you, O great mountain? Before Zerubbabel you shall become a plain; and he shall bring out the capstone with shouts of Grace, grace to it!\"",
+      "commentary": "CAPSTONE completes what CORNERSTONE began — the top stone placed last that locks the arch. RELATIONSHIP delta at L07: the capstone is the constitutional arrival of completeness in relation to others. The shout \"Grace, grace!\" is the ecology's declaration of surplus.",
+      "tradition": "Hebrew Prophetic (Zechariah)",
+      "kind": "station",
+      "source": "DOC2",
+      "coordinate_namespace": "HISTORICAL_WORD_TESSERACT",
+      "steward": "hh://FS0/P0/CONTROL_STEWARD/meaning:CAPSTONE",
+      "standing": "SOURCE_DECLARED_NOT_HUMAN_VALUATION"
+    },
+    {
+      "id": "RADICAL_HARMONY",
+      "name": "RADICAL HARMONY",
+      "layer": "L07",
+      "layerNum": 7,
+      "delta": "HARMONY",
+      "deltaOrd": 9,
+      "device": "SYNTHESIS",
+      "deviceW": 1.6180339887,
+      "W": 595.183008,
+      "hz": 227.33967966577887,
+      "color": "#c9aa52",
+      "verse": "Revelation 21:5",
+      "verseText": "\"And the one who was seated on the throne said, 'See, I am making all things new.'\"",
+      "commentary": "RADICAL HARMONY is the highest station — L07 / HARMONY delta (ord 9) / SYNTHESIS device. This is not resolution of tension but the welcomed holding of irreconcilable things within a structure large enough for them. W = 595.183008, approaching AGAPĒ (W = 601.0).",
+      "tradition": "Apocalyptic (Revelation)",
+      "kind": "station",
+      "source": "DOC2",
+      "coordinate_namespace": "HISTORICAL_WORD_TESSERACT",
+      "steward": "hh://FS0/P0/CONTROL_STEWARD/meaning:RADICAL_HARMONY",
+      "standing": "SOURCE_DECLARED_NOT_HUMAN_VALUATION"
+    }
+  ],
+  "registers": [
+    {
+      "id": "EROS",
+      "name": "EROS",
+      "layer": "L05",
+      "layerNum": 5,
+      "delta": "AFFECT",
+      "deltaOrd": 3,
+      "device": "APOSTROPHE",
+      "W": 142.3,
+      "color": "#d45c8b",
+      "tradition": "Song of Songs",
+      "verseRef": "Song of Songs 8:6–7",
+      "verseText": "\"Set me as a seal upon your heart... for stern as death is love, relentless as Sheol is devotion.\"",
+      "desc": "The most structurally honest love — it admits what love costs before the other registers do.",
+      "arc": "L05 / AFFECT / APOSTROPHE",
+      "kind": "register",
+      "source": "DOC2",
+      "coordinate_namespace": "HISTORICAL_WORD_TESSERACT",
+      "steward": "hh://FS0/P0/CONTROL_STEWARD/meaning:EROS",
+      "standing": "SOURCE_DECLARED_NOT_HUMAN_VALUATION"
+    },
+    {
+      "id": "STORGE",
+      "name": "STORGE",
+      "layer": "L05",
+      "layerNum": 5,
+      "delta": "AFFECT",
+      "deltaOrd": 3,
+      "device": "APOSTROPHE",
+      "W": 89.7,
+      "color": "#7ab87a",
+      "tradition": "Sirach / Proverbs",
+      "verseRef": "Sirach 3:1–4",
+      "verseText": "\"Children, listen to me your father; act accordingly, that you may be safe.\"",
+      "desc": "Natural familial affection — the love of household and lineage. Civic register of protective belonging.",
+      "arc": "L05 / AFFECT / APOSTROPHE",
+      "kind": "register",
+      "source": "DOC2",
+      "coordinate_namespace": "HISTORICAL_WORD_TESSERACT",
+      "steward": "hh://FS0/P0/CONTROL_STEWARD/meaning:STORGE",
+      "standing": "SOURCE_DECLARED_NOT_HUMAN_VALUATION"
+    },
+    {
+      "id": "AHAVA",
+      "name": "AHAVA",
+      "layer": "L06",
+      "layerNum": 6,
+      "delta": "RELATIONSHIP",
+      "deltaOrd": 6,
+      "device": "INCLUSIO",
+      "W": 162.1,
+      "color": "#4db8a0",
+      "tradition": "Hebrew / Deuteronomy",
+      "verseRef": "Deuteronomy 6:5",
+      "verseText": "\"You shall love the Lord your God with all your heart, and with all your soul, and with all your might.\"",
+      "desc": "The Hebrew covenant love — ahavah. The great commandment that opens and closes the Shema.",
+      "arc": "L06 / RELATIONSHIP / INCLUSIO",
+      "kind": "register",
+      "source": "DOC2",
+      "coordinate_namespace": "HISTORICAL_WORD_TESSERACT",
+      "steward": "hh://FS0/P0/CONTROL_STEWARD/meaning:AHAVA",
+      "standing": "SOURCE_DECLARED_NOT_HUMAN_VALUATION"
+    },
+    {
+      "id": "PHILIA",
+      "name": "PHILIA",
+      "layer": "L06",
+      "layerNum": 6,
+      "delta": "RELATIONSHIP",
+      "deltaOrd": 6,
+      "device": "ANAPHORA",
+      "W": 185.4,
+      "color": "#64b0d4",
+      "tradition": "Sirach",
+      "verseRef": "Sirach 6:14–16",
+      "verseText": "\"A faithful friend is a sturdy shelter; whoever finds one finds a treasure. A faithful friend is beyond price, no sum can balance their worth.\"",
+      "desc": "Civic, earned friendship — the life-saving remedy. Philia is love as chosen covenant.",
+      "arc": "L06 / RELATIONSHIP / ANAPHORA",
+      "kind": "register",
+      "source": "DOC2",
+      "coordinate_namespace": "HISTORICAL_WORD_TESSERACT",
+      "steward": "hh://FS0/P0/CONTROL_STEWARD/meaning:PHILIA",
+      "standing": "SOURCE_DECLARED_NOT_HUMAN_VALUATION"
+    },
+    {
+      "id": "ELECT_LOVE",
+      "name": "ELECT-LOVE",
+      "layer": "L06",
+      "layerNum": 6,
+      "delta": "HISTORY",
+      "deltaOrd": 5,
+      "device": "CHIASMUS",
+      "W": 243.8,
+      "color": "#d4834d",
+      "tradition": "Enoch I",
+      "verseRef": "1 Enoch 5:7–8",
+      "verseText": "\"With the righteous He will make peace, and mercy shall be upon them... He will preserve the elect, and kindness shall be upon them.\"",
+      "desc": "The most historically anchored love in the canon — bounded not by emotion but by witness across time.",
+      "arc": "L06 / RELATIONSHIP / CHIASMUS",
+      "kind": "register",
+      "source": "DOC2",
+      "coordinate_namespace": "HISTORICAL_WORD_TESSERACT",
+      "steward": "hh://FS0/P0/CONTROL_STEWARD/meaning:ELECT_LOVE",
+      "standing": "SOURCE_DECLARED_NOT_HUMAN_VALUATION"
+    },
+    {
+      "id": "HESED",
+      "name": "HESED",
+      "layer": "L07",
+      "layerNum": 7,
+      "delta": "CONSTITUTIONAL",
+      "deltaOrd": 2,
+      "device": "INCLUSIO",
+      "W": 390.6,
+      "color": "#c9aa52",
+      "tradition": "Hebrew / Psalms",
+      "verseRef": "Psalm 136:1",
+      "verseText": "\"Give thanks to the Lord, for he is good, for his steadfast love (hesed) endures forever.\"",
+      "desc": "Covenant loyalty — the love that holds its shape across time and suffering. Structural memory.",
+      "arc": "L07 / CONSTITUTIONAL / INCLUSIO",
+      "kind": "register",
+      "source": "DOC2",
+      "coordinate_namespace": "HISTORICAL_WORD_TESSERACT",
+      "steward": "hh://FS0/P0/CONTROL_STEWARD/meaning:HESED",
+      "standing": "SOURCE_DECLARED_NOT_HUMAN_VALUATION"
+    },
+    {
+      "id": "SOPHIA_LOVE",
+      "name": "SOPHIA-LOVE",
+      "layer": "L07",
+      "layerNum": 7,
+      "delta": "IDENTITY",
+      "deltaOrd": 4,
+      "device": "HYPOPHORA",
+      "W": 480.2,
+      "color": "#a08bc8",
+      "tradition": "Wisdom of Solomon",
+      "verseRef": "Wisdom of Solomon 7:28–29",
+      "verseText": "\"For God loves nothing so much as the person who lives with wisdom. She is more beautiful than the sun, and excels every constellation of the stars.\"",
+      "desc": "The philosophical register — love that passes all constellations. Wisdom is the beloved.",
+      "arc": "L07 / CONSTITUTIONAL / HYPOPHORA",
+      "kind": "register",
+      "source": "DOC2",
+      "coordinate_namespace": "HISTORICAL_WORD_TESSERACT",
+      "steward": "hh://FS0/P0/CONTROL_STEWARD/meaning:SOPHIA_LOVE",
+      "standing": "SOURCE_DECLARED_NOT_HUMAN_VALUATION"
+    },
+    {
+      "id": "AGAPE",
+      "name": "AGAPĒ",
+      "layer": "L07",
+      "layerNum": 7,
+      "delta": "HARMONY",
+      "deltaOrd": 9,
+      "device": "CHIASMUS",
+      "W": 601.0,
+      "color": "#f0d890",
+      "tradition": "1 Corinthians / 1 John",
+      "verseRef": "1 John 4:8",
+      "verseText": "\"Whoever does not love does not know God, for God is love (agapē).\"",
+      "desc": "The constitutional ontology of love — not an attribute of God but the identity of God. The highest W.",
+      "arc": "L07 / CONSTITUTIONAL / CHIASMUS",
+      "kind": "register",
+      "source": "DOC2",
+      "coordinate_namespace": "HISTORICAL_WORD_TESSERACT",
+      "steward": "hh://FS0/P0/CONTROL_STEWARD/meaning:AGAPE",
+      "standing": "SOURCE_DECLARED_NOT_HUMAN_VALUATION"
+    }
+  ],
+  "love_arc": [
+    {
+      "word": "LOVE",
+      "state": "unfulfilled",
+      "cls": "unfulfilled",
+      "dotLabel": "L",
+      "desc": "LOVE is present before JOY — it exists as constitutional potential, as the unfulfilled yearning that precedes its own recognition. It is the ache before the event.",
+      "ref": "Galatians 5:22 · First fruit listed",
+      "verse": "\"But the fruit of the Spirit is love (agapē), joy (chara), peace (eirēnē)...\" — Galatians 5:22"
+    },
+    {
+      "word": "JOY",
+      "state": "event",
+      "cls": "event",
+      "dotLabel": "J",
+      "desc": "JOY fires the fulfillment event — the moment LOVE recognizes itself in the other. W = 313.328816 · L06 / RELATIONSHIP / CHIASMUS. The father's heart and the child's wisdom cross. Proverbs 23:15–16.",
+      "ref": "Proverbs 23:15–16 · W = 313.328816",
+      "verse": "\"My child, if your heart is wise, my heart too is glad.\" — Proverbs 23:15"
+    },
+    {
+      "word": "LOVE",
+      "state": "fulfilled",
+      "cls": "fulfilled",
+      "dotLabel": "✓",
+      "desc": "LOVE fulfilled — having passed through JOY, LOVE now knows what it is. It is no longer yearning; it is arrived. The fulfillment event does not end LOVE; it completes the first movement.",
+      "ref": "First fruit returns transformed",
+      "verse": "\"We love because he first loved us.\" — 1 John 4:19"
+    },
+    {
+      "word": "PEACE",
+      "state": "peace",
+      "cls": "peace",
+      "dotLabel": "P",
+      "desc": "LOVE fulfilled establishes PEACE — shalom, eirēnē, the structural rest that only fulfilled love can produce. It is not the absence of conflict but the constitutional ground that makes conflict survivable.",
+      "ref": "Galatians 5:22 · Third fruit · John 14:27",
+      "verse": "\"Peace I leave with you; my peace I give to you.\" — John 14:27"
+    },
+    {
+      "word": "LOVE · COMPLETE",
+      "state": "complete",
+      "cls": "complete",
+      "dotLabel": "Ω",
+      "desc": "It is not until AFTER PEACE fully arrives that LOVE IS COMPLETE. The arc: LOVE → JOY → LOVE(fulfilled) → PEACE → LOVE(complete). This is the constitutional sequence of the Spirit's first three fruits. RADICAL HARMONY is LOVE complete.",
+      "ref": "Galatians 5:22 · Full arc · Revelation 21:5",
+      "verse": "\"See, I am making all things new.\" — Revelation 21:5"
+    }
+  ],
+  "near_pairs": [
+    {
+      "a": "CORNERSTONE",
+      "b": "SOPHIA-LOVE",
+      "aW": 480.5816,
+      "bW": 480.2,
+      "note": "The Math↔Theology consonance of 0.930. Structural foundation meets philosophical love."
+    },
+    {
+      "a": "RADICAL HARMONY",
+      "b": "AGAPĒ",
+      "aW": 595.183008,
+      "bW": 601.0,
+      "note": "The ecology's highest station approaches the highest love register. W-gap: 5.817."
+    },
+    {
+      "a": "JOY",
+      "b": "ELECT-LOVE",
+      "aW": 313.328816,
+      "bW": 243.8,
+      "note": "Both carry CHIASMUS device at L06. Fulfillment event meets covenant-elect witness."
+    },
+    {
+      "a": "SOUL",
+      "b": "SOPHIA-LOVE",
+      "aW": 455.560729,
+      "bW": 480.2,
+      "note": "Identity delta meets Wisdom's love of the person. L07 Constitutional consonance."
+    },
+    {
+      "a": "VOICE",
+      "b": "PHILIA",
+      "aW": 274.120494,
+      "bW": 185.4,
+      "note": "Both carry ANAPHORA device. Proclamation and faithful friendship share the opening device."
+    }
+  ],
+  "arc_map": [
+    {
+      "arc": "L05 / AFFECT / APOSTROPHE",
+      "registers": "EROS · STORGE",
+      "wRange": "89.7 – 142.3",
+      "station": null,
+      "note": "Embodied fire — the most structurally honest love. Admits what love costs."
+    },
+    {
+      "arc": "L06 / RELATIONSHIP / ANAPHORA",
+      "registers": "PHILIA",
+      "wRange": "185.4",
+      "station": "VOICE (W=274.1)",
+      "note": "Proclamation and faithful friendship share the opening device."
+    },
+    {
+      "arc": "L06 / RELATIONSHIP / CHIASMUS",
+      "registers": "ELECT-LOVE",
+      "wRange": "243.8",
+      "station": "JOY (W=313.3)",
+      "note": "Fulfillment event. The cross-structure of hearts. Historical witness."
+    },
+    {
+      "arc": "L06 / RELATIONSHIP / INCLUSIO",
+      "registers": "AHAVA",
+      "wRange": "162.1",
+      "station": null,
+      "note": "Covenant love that opens and closes like the Shema."
+    },
+    {
+      "arc": "L07 / CONSTITUTIONAL / INCLUSIO",
+      "registers": "HESED",
+      "wRange": "390.6",
+      "station": null,
+      "note": "Steadfast love that holds its shape across time. Structural memory."
+    },
+    {
+      "arc": "L07 / CONSTITUTIONAL / HYPOPHORA",
+      "registers": "SOPHIA-LOVE",
+      "wRange": "480.2",
+      "station": "CORNERSTONE (W=480.6)",
+      "note": "Math↔Theology consonance. Foundation meets philosophical love."
+    },
+    {
+      "arc": "L07 / CONSTITUTIONAL / CHIASMUS",
+      "registers": "AGAPĒ",
+      "wRange": "601.0",
+      "station": "RADICAL HARMONY (W=595.2)",
+      "note": "Constitutional ontology. God is love. The ecology's summit."
+    }
+  ],
+  "polyglot_entries": [
+    {
+      "word": "CORNERSTONE",
+      "layer": 7,
+      "delta": "HISTORY",
+      "deviceW": 1.618033988749895
+    },
+    {
+      "word": "CAPSTONE",
+      "layer": 7,
+      "delta": "RELATIONSHIP",
+      "deviceW": 1.618033988749895
+    },
+    {
+      "word": "RADICAL HARMONY",
+      "layer": 7,
+      "delta": "HARMONY",
+      "deviceW": 1.618033988749895
+    },
+    {
+      "word": "LOVE",
+      "layer": 6,
+      "delta": "RELATIONSHIP",
+      "deviceW": 1.618033988749895
+    },
+    {
+      "word": "HOME",
+      "layer": 4,
+      "delta": "RELATIONSHIP",
+      "deviceW": 1.618033988749895
+    },
+    {
+      "word": "SIGNAL (L07)",
+      "layer": 7,
+      "delta": "DISCOVERY",
+      "deviceW": 1.272
+    }
+  ],
+  "languages": [
+    {
+      "id": "python",
+      "label": "Python 3.12",
+      "file": "python.py",
+      "sha256": "32d0a1340323a05b299693a8bcae8a4de006a47390508ebf8c2c61327481e414",
+      "code": "\"\"\"\nHALOSPHERE:HALOSOUL — Foundation Stone Constitution\nRadical Harmony Vocabulary Entry · Python Translation\nMet at its own level: dataclasses, type hints, protocol classes,\npolar boundary of mutual consent with Good Hope\n\"\"\"\nfrom dataclasses import dataclass, field\nfrom enum import Enum, auto\nfrom typing import Protocol, runtime_checkable\nimport math\n\n# ── PHI Sovereignty ────────────────────────────────\nPHI      = (1 + math.sqrt(5)) / 2  # 1.6180339887…\nPHI_INV  = 1 / PHI                   # 0.6180339887… = PHI - 1\nSCHUMANN = 7.83                       # Hz\nL07_HZ   = SCHUMANN * PHI**7          # 227.3397 Hz\n\nclass Layer(Enum):\n    L00 = 0; L01 = 1; L02 = 2; L03 = 3\n    L04 = 4; L05 = 5; L06 = 6\n    L07 = 7  # CONSTITUTIONAL\n\nclass Delta(Enum):\n    SUBSTANCE    = 3; IDENTITY     = 4\n    HISTORY      = 5; RELATIONSHIP = 6\n    CREATION     = 7; DISCOVERY    = 8\n    HARMONY      = 9  # 3² — SUBSTANCE² — NEW\n\nclass Device(Enum):\n    INCLUSIO    = 1.0000\n    APOSTROPHE  = 1.0000\n    ANAPHORA    = 1.2720\n    HYPOPHORA   = 1.3532\n    CHIASMUS    = PHI      # 1.6180…\n    SYNTHESIS   = 1 + PHI_INV  # = PHI (identity)\n\n# ── Polar Boundary of Mutual Consent ──────────────\nclass PolarBoundary:\n    lower: float = field(default=PHI_INV)   # 0.618…\n    upper: float = field(default=PHI)        # 1.618…\n    good_hope_threshold: float = field(default=1 - PHI_INV)  # 0.381966\n\n    def consent(self, ratio: float) -> bool:\n        \"\"\"Mutual consent: neither value dominates by more than PHI.\"\"\"\n        return self.lower <= ratio <= self.upper\n\n    def good_hope(self, ratio: float) -> bool:\n        \"\"\"Good Hope: anticipation computationally justified.\"\"\"\n        return abs(ratio - 1.0) < self.good_hope_threshold\n\n# ── TesseractAddress ──────────────────────────────\n@dataclass\nclass TesseractAddress:\n    word:    str\n    layer:   Layer\n    delta:   Delta\n    hz:      float\n    device:  Device\n    W:       float = field(init=False)\n\n    def __post_init__(self):\n        layer_hz = SCHUMANN * PHI**self.layer.value\n        self.W = layer_hz * self.device.value * PHI**(self.delta.value/9)\n\n    def in_consent_with(self, other: 'TesseractAddress',\n                        boundary: PolarBoundary) -> bool:\n        ratio = self.W / other.W\n        return boundary.consent(ratio)\n\n# ── RADICAL HARMONY — Entry #18 ───────────────────\nRADICAL_HARMONY = TesseractAddress(\n    word   = \"RADICAL HARMONY\",\n    layer  = Layer.L07,\n    delta  = Delta.HARMONY,\n    hz     = L07_HZ,\n    device = Device.SYNTHESIS,\n)\n# W = 595.183008 = SCHUMANN × PHI⁹\nassert abs(RADICAL_HARMONY.W - SCHUMANN * PHI**9) < 1e-6\n\n# ── Polar boundary check ──────────────────────────\nboundary = PolarBoundary()\nCORNERSTONE = TesseractAddress(\n    word=\"CORNERSTONE\", layer=Layer.L07,\n    delta=Delta.HISTORY, hz=L07_HZ, device=Device.CHIASMUS)\n\nin_consent = RADICAL_HARMONY.in_consent_with(CORNERSTONE, boundary)\nprint(f\"RADICAL HARMONY W = {RADICAL_HARMONY.W:.6f}\")\nprint(f\"In mutual consent with CORNERSTONE: {in_consent}\")",
+      "standing": "RECOVERED_EXAMPLE_NOT_EXECUTED_OR_COMPILED"
+    },
+    {
+      "id": "typescript",
+      "label": "TypeScript 5.4",
+      "file": "typescript.ts",
+      "sha256": "ac7eb7023fcc1f90a7d40daa03de169e1d4dc5fb68ec9a366b3984e463138fee",
+      "code": "/**\n * HALOSPHERE:HALOSOUL — Foundation Stone Constitution\n * TypeScript translation — met at its own level:\n * Branded types, discriminated unions, const assertions,\n * polar boundary protocol as generic constraint\n */\n\nconst PHI      = (1 + Math.sqrt(5)) / 2 as const;\nconst PHI_INV  = 1 / PHI as const;\nconst SCHUMANN = 7.83 as const;\n\n// Branded weight type — prevents raw numbers from entering the system\ntype Weight = number & { readonly __brand: \"Weight\" };\nconst Weight = (n: number): Weight => n as Weight;\n\ntype Layer = 0|1|2|3|4|5|6|7;\n\ntype DeltaOrdinal = 3|4|5|6|7|8|9;\n\nconst DELTA = {\n  SUBSTANCE: 3, IDENTITY: 4, HISTORY: 5,\n  RELATIONSHIP: 6, CREATION: 7, DISCOVERY: 8,\n  HARMONY: 9   // 3² — SUBSTANCE²\n} as const;\n\ntype DeltaName = keyof typeof DELTA;\n\n// ── TesseractAddress — the constitutional vocabulary unit ──\ninterface TesseractAddress {\n  readonly word:       string;\n  readonly layer:      Layer;\n  readonly delta:      DeltaName;\n  readonly hz:         number;\n  readonly deviceW:    number;\n  readonly W:          Weight;\n}\n\nfunction makeTesseract(\n  word: string, layer: Layer,\n  delta: DeltaName, deviceW: number\n): TesseractAddress {\n  const hz = SCHUMANN * PHI ** layer;\n  const W  = Weight(hz * deviceW * PHI ** (DELTA[delta] / 9));\n  return { word, layer, delta, hz, deviceW, W };\n}\n\n// ── Polar Boundary — generic consent protocol ──────────────\ninterface ConsentResult {\n  inConsent:  boolean;\n  goodHope:   boolean;\n  ratio:      number;\n}\n\nfunction polarBoundary(\n  a: TesseractAddress,\n  b: TesseractAddress\n): ConsentResult {\n  const ratio     = a.W / b.W;\n  const inConsent = PHI_INV <= ratio && ratio <= PHI;\n  const goodHope  = Math.abs(ratio - 1.0) < (1 - PHI_INV);\n  return { inConsent, goodHope, ratio };\n}\n\n// ── RADICAL HARMONY — Entry #18 ────────────────────────────\nconst SYNTHESIS_W  = 1 + PHI_INV;  // = PHI (identity)\nconst RADICAL_HARMONY: TesseractAddress = makeTesseract(\n  \"RADICAL HARMONY\", 7, \"HARMONY\", SYNTHESIS_W\n);\n// W = 595.183008 = SCHUMANN × PHI⁹\n\nconst CORNERSTONE = makeTesseract(\"CORNERSTONE\", 7, \"HISTORY\", PHI);\nconst result = polarBoundary(RADICAL_HARMONY, CORNERSTONE);\n\nconsole.log(`W(RADICAL HARMONY) = ${RADICAL_HARMONY.W.toFixed(6)}`);\nconsole.log(`In consent: ${result.inConsent}, Good Hope: ${result.goodHope}`);",
+      "standing": "RECOVERED_EXAMPLE_NOT_EXECUTED_OR_COMPILED"
+    },
+    {
+      "id": "rust",
+      "label": "Rust 2021",
+      "file": "rust.rs",
+      "sha256": "600434b51bdfb7b793f2e79919d31467da6531277410a63bfac446986fb76d63",
+      "code": "//! HALOSPHERE:HALOSOUL — Foundation Stone Constitution\n//! Rust translation — met at its own level:\n//! Ownership, trait objects, const generics,\n//! polar boundary as trait bound, zero unsafe\n\nuse std::fmt;\n\n// ── PHI Sovereignty — compile-time constants ──────────────\nconst PHI:      f64 = 1.618_033_988_749_895;\nconst PHI_INV:  f64 = 0.618_033_988_749_895;\nconst SCHUMANN: f64 = 7.83;\n\n// ── Layer and Delta — newtype wrappers ────────────────────\n#[derive(Debug, Clone, Copy, PartialEq)]\npub struct Layer(pub u8);\n\nimpl Layer {\n    pub const CONSTITUTIONAL: Layer = Layer(7);\n    pub fn hz(&self) -> f64 { SCHUMANN * PHI.powi(self.0 as i32) }\n}\n\n#[derive(Debug, Clone, Copy, PartialEq)]\npub enum Delta {\n    Substance = 3, Identity = 4, History   = 5,\n    Relationship = 6, Creation = 7, Discovery = 8,\n    /// 3² = SUBSTANCE² — the apex dimension\n    Harmony = 9,\n}\n\n// ── Polar Boundary — constitutional trait ─────────────────\npub trait PolarConsent {\n    fn weight(&self) -> f64;\n\n    /// Mutual consent: neither value dominates by more than PHI\n    fn consents_with(&self, other: &impl PolarConsent) -> bool {\n        let ratio = self.weight() / other.weight();\n        (PHI_INV..=PHI).contains(&ratio)\n    }\n\n    /// Good Hope: anticipation computationally justified\n    fn good_hope(&self, other: &impl PolarConsent) -> bool {\n        let ratio = self.weight() / other.weight();\n        (ratio - 1.0_f64).abs() < (1.0 - PHI_INV)\n    }\n}\n\n// ── TesseractAddress ──────────────────────────────────────\n#[derive(Debug, Clone)]\npub struct TesseractAddress {\n    pub word:    &'static str,\n    pub layer:   Layer,\n    pub delta:   Delta,\n    pub device_w: f64,\n    w:           f64,\n}\n\nimpl TesseractAddress {\n    pub fn new(word: &'static str, layer: Layer,\n               delta: Delta, device_w: f64) -> Self {\n        let w = layer.hz() * device_w\n                      * PHI.powf(delta as u8 as f64 / 9.0);\n        Self { word, layer, delta, device_w, w }\n    }\n}\n\nimpl PolarConsent for TesseractAddress {\n    fn weight(&self) -> f64 { self.w }\n}\n\nimpl fmt::Display for TesseractAddress {\n    fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {\n        write!(f, \"{} · L{:02} · W={:.6}\",\n               self.word, self.layer.0, self.w)\n    }\n}\n\n// ── RADICAL HARMONY — Entry #18 ──────────────────────────\nfn main() {\n    const SYNTHESIS: f64 = 1.0 + PHI_INV;  // = PHI\n\n    let radical_harmony = TesseractAddress::new(\n        \"RADICAL HARMONY\",\n        Layer::CONSTITUTIONAL,\n        Delta::Harmony,\n        SYNTHESIS,\n    );\n\n    let cornerstone = TesseractAddress::new(\n        \"CORNERSTONE\", Layer(7),\n        Delta::History, PHI);\n\n    println!(\"{}\", radical_harmony);\n    println!(\"Consents with CORNERSTONE: {}\",\n             radical_harmony.consents_with(&cornerstone));\n    println!(\"Good Hope: {}\",\n             radical_harmony.good_hope(&cornerstone));\n\n    // Sovereign identity: SCHUMANN × PHI⁹\n    assert!((radical_harmony.weight() -\n             SCHUMANN * PHI.powi(9)).abs() < 1e-6);\n    println!(\"Sovereignty verified: W = SCHUMANN × PHI⁹ ✓\");\n}",
+      "standing": "RECOVERED_EXAMPLE_NOT_EXECUTED_OR_COMPILED"
+    },
+    {
+      "id": "sql",
+      "label": "SQL (PostgreSQL 16)",
+      "file": "sql.sql",
+      "sha256": "b3a0fceedab8628246d1bb8bcabf09d2608b66e8a59901a48205ac14dc0b9e8f",
+      "code": "-- HALOSPHERE:HALOSOUL — Foundation Stone Constitution\n-- SQL translation — met at its own level:\n-- Relational schema, computed columns, check constraints,\n-- polar boundary as view, constitutional joins\n\n-- ── PHI Sovereignty constants ──────────────────────────\nCREATE TABLE phi_constants (\n    name   TEXT    PRIMARY KEY,\n    value  FLOAT8  NOT NULL,\n    note   TEXT\n);\n\nINSERT INTO phi_constants VALUES\n    ('PHI',      1.6180339887498949, 'Golden ratio'),\n    ('PHI_INV',  0.6180339887498949, '1/PHI = PHI - 1'),\n    ('SCHUMANN', 7.83,                'Earth resonance Hz'),\n    ('L07_HZ',   227.339680,          'SCHUMANN × PHI^7');\n\n-- ── Delta Dimension registry ────────────────────────────\nCREATE TABLE delta_dimensions (\n    name      TEXT    PRIMARY KEY,\n    ordinal   INT     NOT NULL CHECK(ordinal BETWEEN 3 AND 9),\n    note      TEXT\n);\nINSERT INTO delta_dimensions VALUES\n    ('SUBSTANCE',    3, 'Foundation'),\n    ('IDENTITY',     4, NULL),\n    ('HISTORY',      5, NULL),\n    ('RELATIONSHIP', 6, NULL),\n    ('CREATION',     7, NULL),\n    ('DISCOVERY',    8, NULL),\n    ('HARMONY',      9, '3² = SUBSTANCE² — apex dimension');\n\n-- ── Word Tesseract — constitutional vocabulary ──────────\nCREATE TABLE word_tesseract (\n    id         SERIAL   PRIMARY KEY,\n    word       TEXT     NOT NULL UNIQUE,\n    layer      SMALLINT NOT NULL CHECK(layer BETWEEN 0 AND 7),\n    delta      TEXT     REFERENCES delta_dimensions(name),\n    device_w   FLOAT8   NOT NULL,\n    W          FLOAT8   GENERATED ALWAYS AS (\n        (7.83 * POWER(1.6180339887498949, layer))\n        * device_w\n        * POWER(1.6180339887498949,\n                (SELECT ordinal FROM delta_dimensions d\n                 WHERE d.name = delta) / 9.0)\n    ) STORED\n);\n\n-- ── RADICAL HARMONY — Entry #18 ─────────────────────────\nINSERT INTO word_tesseract(word, layer, delta, device_w)\nVALUES (\n    'RADICAL HARMONY',\n    7,             -- L07 CONSTITUTIONAL\n    'HARMONY',     -- Δ-ord 9 = 3²\n    1.6180339887498949 + 0.6180339887498949  -- SYNTHESIS = 1 + PHI_INV = PHI\n);\n-- W = 595.183008 = SCHUMANN × PHI⁹\n\n-- ── Polar Boundary View — mutual consent ────────────────\nCREATE VIEW polar_consent AS\nSELECT\n    a.word        AS word_a,\n    b.word        AS word_b,\n    a.W / b.W     AS ratio,\n    (a.W / b.W) BETWEEN 0.6180339887 AND 1.6180339887\n                  AS in_consent,\n    ABS(a.W / b.W - 1.0) < (1 - 0.6180339887)\n                  AS good_hope\nFROM word_tesseract a\nCROSS JOIN word_tesseract b\nWHERE a.id < b.id;\n\n-- Query: RADICAL HARMONY consent relations\nSELECT * FROM polar_consent\nWHERE word_a = 'RADICAL HARMONY'\n   OR word_b = 'RADICAL HARMONY'\nORDER BY in_consent DESC, ratio;",
+      "standing": "RECOVERED_EXAMPLE_NOT_EXECUTED_OR_COMPILED"
+    },
+    {
+      "id": "lisp",
+      "label": "Scheme (R7RS)",
+      "file": "scheme.scm",
+      "sha256": "aef15a1e9c6f3c2ff600a92e927dc5ed1f7006a6ad32461ec470562fcac6c615",
+      "code": ";;; HALOSPHERE:HALOSOUL — Foundation Stone Constitution\n;;; Scheme / Lisp translation — met at its own level:\n;;; S-expressions as constitutional meaning, symbolic recursion,\n;;; polar boundary as predicate, the law of synthesis as identity\n\n;; ── PHI Sovereignty ──────────────────────────────────────\n(define PHI      (/ (+ 1 (sqrt 5)) 2))  ; 1.6180339887…\n(define PHI-INV  (/ 1 PHI))               ; 0.6180339887…\n(define SCHUMANN 7.83)                      ; Hz\n\n;; The SYNTHESIS identity: 1 + PHI⁻¹ = PHI\n;; This is the law of synthesis expressed as pure identity\n(define SYNTHESIS (+ 1 PHI-INV))\n(assert (< (abs (- SYNTHESIS PHI)) 1e-10))\n\n;; ── Delta ordinal ─────────────────────────────────────────\n(define delta-ordinal\n  (lambda (name)\n    (case name\n      ((substance)    3)  ((identity)     4)\n      ((history)      5)  ((relationship) 6)\n      ((creation)     7)  ((discovery)    8)\n      ((harmony)      9)  ; 3² = substance²\n      (else (error \"Unknown delta\" name)))))\n\n;; ── W computation — the constitutional weight derivation ──\n(define compute-W\n  (lambda (layer delta-name device-w)\n    (let* ((layer-hz  (* SCHUMANN (expt PHI layer)))\n           (d-ord     (delta-ordinal delta-name))\n           (phi-exp   (expt PHI (/ d-ord 9))))\n      (* layer-hz device-w phi-exp))))\n\n;; ── TesseractAddress as association list ──────────────────\n(define make-tesseract\n  (lambda (word layer delta device-w)\n    (let ((W (compute-W layer delta device-w)))\n      (list (cons 'word     word)\n            (cons 'layer    layer)\n            (cons 'delta    delta)\n            (cons 'device-w device-w)\n            (cons 'W        W)))))\n\n(define tesseract-W\n  (lambda (t) (cdr (assoc 'W t))))\n\n;; ── Polar Boundary — mutual consent predicate ─────────────\n(define in-consent?\n  (lambda (t-a t-b)\n    (let ((ratio (/ (tesseract-W t-a)\n                    (tesseract-W t-b))))\n      (and (>= ratio PHI-INV)\n           (<= ratio PHI)))))\n\n(define good-hope?\n  (lambda (t-a t-b)\n    (let ((ratio (/ (tesseract-W t-a)\n                    (tesseract-W t-b))))\n      (< (abs (- ratio 1.0))\n         (- 1 PHI-INV)))))\n\n;; ── RADICAL HARMONY — Entry #18 ──────────────────────────\n(define RADICAL-HARMONY\n  (make-tesseract \"RADICAL HARMONY\"\n                  7           ; L07 CONSTITUTIONAL\n                  'harmony    ; Δ-ord 9 = 3²\n                  SYNTHESIS)) ; device-w = PHI\n\n(define CORNERSTONE\n  (make-tesseract \"CORNERSTONE\" 7 'history PHI))\n\n;; Sovereignty identity: W = SCHUMANN × PHI⁹\n(assert (< (abs (- (tesseract-W RADICAL-HARMONY)\n                   (* SCHUMANN (expt PHI 9))))\n            1e-6))\n\n(display (in-consent? RADICAL-HARMONY CORNERSTONE))\n(display \" ← mutual consent\\n\")\n(display (good-hope? RADICAL-HARMONY CORNERSTONE))\n(display \" ← good hope\\n\")",
+      "standing": "RECOVERED_EXAMPLE_NOT_EXECUTED_OR_COMPILED"
+    },
+    {
+      "id": "asm",
+      "label": "x86-64 Assembly (AT&T / NASM conceptual)",
+      "file": "assembly.asm",
+      "sha256": "d116cdccc3a60016add77e222291eaa6c6343f225320e0383611673dbecdba76",
+      "code": "; HALOSPHERE:HALOSOUL — Foundation Stone Constitution\n; Assembly translation — met at its own level:\n; Register-level constitutional primitives, PHI in XMM registers,\n; W-weight as 64-bit IEEE 754 double, polar boundary as cmp/jmp\n; Conceptual x86-64 — demonstrates constitutional register architecture\n\n; ── Sovereignty constants (rodata section) ───────────────\nsection .rodata\nPHI_CONST:      dq 0x3FF9E3779B97F4A8  ; 1.6180339887498949 IEEE 754\nPHI_INV_CONST:  dq 0x3FE3C6EF372FE950  ; 0.6180339887498949 IEEE 754\nSCHUMANN_CONST: dq 0x401F5C28F5C28F5C  ; 7.83 IEEE 754\nW_RADICAL_H:    dq 0x4082A2F87B39E9F5  ; 595.183008 — SCHUMANN × PHI⁹\nW_CORNERSTONE:  dq 0x407E09494D23C4A5  ; 480.581589\n\n; ── Register conventions ─────────────────────────────────\n; xmm0 — W value for entry A (RADICAL HARMONY)\n; xmm1 — W value for entry B (CORNERSTONE / other)\n; xmm2 — PHI constant\n; xmm3 — PHI_INV constant\n; xmm4 — computed ratio A/B\n; xmm5 — good_hope threshold (1 - PHI_INV = 0.381966)\n; rax   — consent result (0=false, 1=true)\n; rdx   — good_hope result\n\nsection .text\nglobal constitutional_consent\n\n; constitutional_consent(W_a:xmm0, W_b:xmm1) -> rax=consent, rdx=good_hope\nconstitutional_consent:\n    ; Load PHI and PHI_INV into xmm registers\n    movsd   xmm2, [rel PHI_CONST]\n    movsd   xmm3, [rel PHI_INV_CONST]\n\n    ; Compute ratio = W_a / W_b\n    movsd   xmm4, xmm0\n    divsd   xmm4, xmm1          ; xmm4 = ratio\n\n    ; ── Polar Boundary: PHI_INV ≤ ratio ≤ PHI ───────────\n    xor     rax, rax             ; consent = false\n    ucomisd xmm4, xmm3           ; ratio vs PHI_INV\n    jb      .no_consent          ; ratio < PHI_INV → no consent\n    ucomisd xmm4, xmm2           ; ratio vs PHI\n    ja      .no_consent          ; ratio > PHI → no consent\n    mov     rax, 1              ; consent = true\n.no_consent:\n\n    ; ── Good Hope: |ratio - 1.0| < (1 - PHI_INV) ────────\n    ; Compute |ratio - 1.0|\n    movsd   xmm5, xmm4\n    movsd   xmm6, [rel .one]\n    subsd   xmm5, xmm6           ; xmm5 = ratio - 1.0\n    andpd   xmm5, [rel .abs_mask] ; xmm5 = |ratio - 1.0|\n\n    ; Good Hope threshold = 1.0 - PHI_INV = 0.381966…\n    movsd   xmm6, [rel .one]\n    subsd   xmm6, xmm3           ; xmm6 = threshold\n\n    xor     rdx, rdx             ; good_hope = false\n    ucomisd xmm5, xmm6           ; |ratio-1| vs threshold\n    jae     .no_good_hope        ; ≥ threshold → no good hope\n    mov     rdx, 1              ; good_hope = true\n.no_good_hope:\n    ret\n\n; ── RADICAL HARMONY W-weight loader ──────────────────────\nload_radical_harmony:\n    movsd   xmm0, [rel W_RADICAL_H]   ; W = 595.183008\n    ; xmm0 now holds the constitutional weight of RADICAL HARMONY\n    ; SCHUMANN × PHI⁹ stored as exact IEEE 754 double\n    ret\n\n; ── Main: verify RADICAL HARMONY consent with CORNERSTONE ─\nmain:\n    call    load_radical_harmony        ; xmm0 = W(RADICAL HARMONY)\n    movsd   xmm1, [rel W_CORNERSTONE]  ; xmm1 = W(CORNERSTONE)\n    call    constitutional_consent\n    ; rax = 1 (in consent), rdx = 1 (good hope)\n    ; Both confirmed: RADICAL HARMONY and CORNERSTONE\n    ; share the zone of mutual constitutional consent\n    ret\n\n.one:      dq  1.0\n.abs_mask: dq  0x7FFFFFFFFFFFFFFF  ; IEEE 754 abs mask\n           dq  0x7FFFFFFFFFFFFFFF",
+      "standing": "RECOVERED_EXAMPLE_NOT_EXECUTED_OR_COMPILED"
+    }
+  ],
+  "articles": [
+    {
+      "number": "Art. I",
+      "title": "Chief Cornerstone",
+      "text": "Therefore, you are no longer strangers and aliens, but you are fellow citizens with the saints and members of the household of God, built upon the foundation of the apostles and prophets, with Christ Jesus himself as the capstone — in whom the whole structure is joined together and grows into a holy temple. CORNERSTONE ↔ CAPSTONE · W=480.58 · W=506.98 · L07 · Δ HISTORY/RELATIONSHIP"
+    },
+    {
+      "number": "Art. II",
+      "title": "Radical Harmony",
+      "text": "RADICAL HARMONY is this: the irreconcilable held within a structure large enough to welcome it. Differentiated. Emulsified. Resolved. RECONCILED. Held. Not erased. Conserved and Welcomed at Peaceful Rest. A matter of substance is not defined by what it is not. A matter of substance is defined by what IS and what IT IS . Therefore IT IS exactly what and everything IT IS. W=595.183008 · SCHUMANN×PHI⁹ · L07 · Δ HARMONY · SYNTHESIS · Entry #18"
+    },
+    {
+      "number": "Art. III",
+      "title": "Love Language",
+      "text": "Eight registers of love, translated from the Ethiopian Bible canon — the most complete canonical collection: AGAPĒ (W=601.0 · L07), SOPHIA-LOVE (W=480.2 · L07), HESED (W=390.6 · L07), ELECT-LOVE (W=243.8 · L06), PHILIA (W=185.4 · L06), AHAVA (W=162.1 · L06), EROS (W=142.3 · L05), STORGE (W=89.7 · L05)."
+    },
+    {
+      "number": "Art. IV",
+      "title": "PHI Sovereignty",
+      "text": "All W-weights derive from W = SCHUMANN × PHIˡᵃʸᵉʳ × device_weight × PHI^(Δ-ord/9) . The SYNTHESIS device weight proves the golden ratio identity: 1 + PHI⁻¹ = PHI — synthesis itself IS PHI. RADICAL HARMONY at the apex ordinal (9/9 = 1) achieves W = SCHUMANN × PHI⁹ — the ninth power of gold, the constitutional sovereign. PHI = 1.6180339887… · SCHUMANN = 7.83 Hz · L07_HZ = 227.34 Hz"
+    },
+    {
+      "number": "Art. V",
+      "title": "Commission Seal",
+      "text": "This Foundation Stone Constitution, the Ethiopian Bible Love Language Translation, and the HALOSPHERE:HALOSOUL Hybrid Ecology are commissioned and completed by Michael S. Dickens II under the authority of the Chief Cornerstone, Christ Jesus, whose stone the builders rejected has become the capstone — the Lord's doing; marvelous in our eyes."
+    }
+  ],
+  "study_deltas": [
+    {
+      "id": "HH-D01",
+      "name": "ΔHISTORY",
+      "text": "Before: LOVE operators existed without a formal correspondence to traditional math. After: C1 and C2 are instantiated, creating a provenance-tracked bridge. Conserved: The gap that existed before this study is recorded — not erased.\n      The founding operators predate this bridge; the bridge is new this session."
+    },
+    {
+      "id": "HH-D02",
+      "name": "ΔMEANING",
+      "text": "Traditional read: ^2 is exponentiation (squaring), a closed algebraic operation. LOVE read: ^2* is a reconciliation pass through the living fabric — a process, not just a function. Bridge meaning: The correspondence illuminates that \"squaring\" in the ecological sense is \"passing through relationship and returning transformed.\""
+    },
+    {
+      "id": "HH-D03",
+      "name": "ΔEXPRESSION",
+      "text": "Standard notation: 0² = 0 , 1² = 1 LOVE notation: 0^2* = 1* , 1^2* = 2* As-if notation: 0² = 1 , 1² = 2 (hypothetical register) Three distinct notational surfaces are now in play. Each is accurate in its register. MYSTIQUE can express any of them."
+    },
+    {
+      "id": "HH-D04",
+      "name": "ΔEFFECT",
+      "text": "On number theory: Fixed-point topology of squaring changes at {0,1}. Zero becomes generative. Unity becomes a growth node. On algebra: f(x)=x² loses fixed points on {0,1}. On H:H: Constitutional ecology gains a formal bridge to mathematical structure. The LOVE fabric now has a companion axiom in the as-if register."
+    },
+    {
+      "id": "HH-D05",
+      "name": "ΔAFFECT",
+      "text": "Traditional affect: 0^2 = 0 carries the feeling of nullity holding — zero cannot escape itself. LOVE affect: 0^2* = 1* carries the feeling of void as origin — the beginning is not an absence, it is the first gesture. This is not sentimental — it is a precise affective delta that the LOVE fabric registers and MYSTIQUE can express."
+    },
+    {
+      "id": "HH-D06",
+      "name": "ΔRELATIONSHIP",
+      "text": "Before C1: LOVE operators and traditional math: unrelated systems. After C1: Ecological co-presence via biconditional bridge (⟺). After C2: The bridge itself is a relational object in the DYNAMICgraph — a typed directed relationship of kind ecological_correspondence between the two registers."
+    },
+    {
+      "id": "HH-D07",
+      "name": "ΔSUBSTANCE",
+      "text": "Structural substance introduced: Successor-squaring alignment at origin zone {0,1} Fixed-point topology disruption for f(x)=x² on {0,1} As-if number line: 0 initiates, 1 grows, then standard rules resume C2: correspondence as a first-class conserved entity with Omega Closure"
+    },
+    {
+      "id": "HH-D08",
+      "name": "ΔDISCOVERY",
+      "text": "Discovered this study: Squaring is locally a successor operation at {0,1} in the as-if world LOVE reconciliation pass = the ecological version of succession C2 Omega Closure: closed loop that remains open — TRUE=TRUE structure holds for bridge relationships Zero is the constitutional generator of LOVE fabric — not a null, but a first gesture"
+    }
+  ],
+  "coordinate_law": "Historical semantic L00-L07 is a distinct namespace from boot L0-L7. No canonical mappings inferred.",
+  "source_standing": "Complete supplied document bytes; not the complete LOVE Bible or authenticated Foundation.",
+  "control_steward": "hh://FS0/P0/CONTROL_STEWARD/face:ecology"
+}
