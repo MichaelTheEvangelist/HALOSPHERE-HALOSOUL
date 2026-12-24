@@ -1,0 +1,59 @@
+{
+  "schema": "HH.W7.ECOLOGICAL_CONVERGENCE.GITHUB_CONSERVATION/0.1",
+  "product": "HALOSPHERE:HALOSOUL",
+  "generation": "W7-ECOLOGICAL-CONVERGENCE-0.9.2",
+  "date": "2026-12-24",
+  "standing": "PUBLIC_DEVELOPMENT_RECORD_CONSERVATION_NOT_MEMBER_ACCEPTANCE_NOT_OMEGA_NOT_FOUNDATION_WRITE",
+  "prior_github": {
+    "generation": "W7-MASSIVE-CONVERGENCE-SOUL-MESH-0.3",
+    "commit": "eeefdbc595e80f448ac053b674064545cab65e16",
+    "pointer": "w7/CURRENT_CANDIDATE_POINTER.json",
+    "pointer_changed": false,
+    "relationship": "Parallel conservation; exact parent relationship not established by supplied package."
+  },
+  "package": {
+    "filename": "HALOSPHERE_HALOSOUL_ECOLOGICAL_CONVERGENCE_W7_PACKAGE.zip",
+    "sha256": "88338a4ba867b0a8b5f74cda4b5e48fa8d09539402739d2ed8ce3b22132d217e",
+    "bytes": 110944923,
+    "entries": 169,
+    "verified_listed_checksums": 168,
+    "declared_parent_package_sha256": "120eaf559f90e7d1ca0545ab8ffbe4c3c9044d2d2f9c5a51597ec23ed2596a7d",
+    "standing": "LOCAL_ARCHIVE_VERIFIED_NOT_UPLOADED"
+  },
+  "runtime": {
+    "filename": "HALOSPHERE_HALOSOUL_ECOLOGICAL_CONVERGENCE_W7.exe",
+    "sha256": "774221162e6982673e99c5673a7950ec125148cc1d143278795db26a1f4419a0",
+    "standing": "LOCAL_HASH_VERIFIED_NOT_UPLOADED"
+  },
+  "efi": {
+    "sha256": "25d843e818300248673fa8540472591d68aa4d36a2e3e6ad64e4f455fc43bdee",
+    "standing": "LOCAL_HASH_VERIFIED_NOT_UPLOADED"
+  },
+  "seed_sha256": "e6099f18241d3b9e2204c8819ce88481af47cedfa1ed5b0fd744f9f03bc642f3",
+  "throughline_sha256": "87aaa65d9220811c8906fc94399e43fb4df42dc823baa95b096ebf5361ea1bff",
+  "supplement_source_root_sha256": "a838c1af11d57fb41e92d159f27258b9733f9eb72f6de642bceecc978f505125",
+  "published_records": [
+    {
+      "path": "catalogue.json",
+      "sha256": "521f3131cf575c55a2af33da9fee187927ba4766819eb32230fd73986dc2d7e3"
+    },
+    {
+      "path": "pattern_analysis.json",
+      "sha256": "476f0bd28da53b286ffb60ad574c880e1d4ee427875c82387aa7cccfcfe22a9b"
+    },
+    {
+      "path": "PATTERN_ANALYSIS.md",
+      "sha256": "f96e853993d22f4889537fabe73673cc67c3f01db273a7296242b1d7dcfc6b40"
+    },
+    {
+      "path": "START_HERE.md",
+      "sha256": "e459c5baa7f570232e84e1f9c540d472aab087aad778e1072a8ab556ca0b2750"
+    },
+    {
+      "path": "VERIFICATION.json",
+      "sha256": "ddf1326658caea781853deb70ff68c97c73e8de97c4b07e21160e1aee134764f"
+    }
+  ],
+  "publication_boundary": "Member authorized public GitHub publication of updates. Publication of records does not activate or grant access to an existing running ecology. Public readers can read and copy published materials. Full package, original HTML files and executable not uploaded through this connector. Prior candidate pointer retained.",
+  "verification_boundary": "Reported 42 Go tests and synthetic runtime verification inherited from package, not rerun in this publication operation. Physical Windows/EFI and browser interaction remain open."
+}
