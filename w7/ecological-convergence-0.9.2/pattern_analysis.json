@@ -1,0 +1,206 @@
+{
+  "schema": "HH.ECOLOGY.PATTERN_ANALYSIS/0.1",
+  "source_root": "a838c1af11d57fb41e92d159f27258b9733f9eb72f6de642bceecc978f505125",
+  "standing": "DEVELOPMENT_PARTNER_ANALYSIS_NOT_SOURCE_RATIFICATION",
+  "patterns": [
+    {
+      "id": "P01",
+      "title": "Register-preserving reconciliation",
+      "source": "DOC1 §§1–3,5,7–8",
+      "advance": "Finite LOVE ^2* transitions and C1/C2 bridge; reconciliation result is a typed relation, not an integer exponent. Unknown 2^2* and C2^2* stay OPEN.",
+      "runtime": "Server-side finite transition inspection; source retrieval; no general interpreter claim."
+    },
+    {
+      "id": "P02",
+      "title": "Conservation of residuals",
+      "source": "DOC1 §4, §6",
+      "advance": "Eight historical DELTA dimensions and false* survive as study-scoped records. Preserve conflicts with the broader delta registry and newer HARMONY ordinal.",
+      "runtime": "Source catalogue and explicit comparison receipts linked to MARATHON."
+    },
+    {
+      "id": "P03",
+      "title": "Differentiated LOVE stations and registers",
+      "source": "DOC2 STATIONS, REGISTERS, ARC_NODES",
+      "advance": "Seven stations, eight sacred-text-linked contextual registers, five-state LOVE arc. Candidate semantic addresses and commentary remain distinct from source verse and the full Bible.",
+      "runtime": "Structured local records, inspectable relation map and literal/lexical lookup."
+    },
+    {
+      "id": "P04",
+      "title": "Substantial relational navigation",
+      "source": "DOC2 constellation, foundation table, arc map",
+      "advance": "Map node placement to semantic layer and delta ordinal; group shared rhetorical devices, preserve historical near-convergence pairs. No human rank or semantic equivalence inferred from W.",
+      "runtime": "Runtime-generated interactive constellation and accessible record inspector."
+    },
+    {
+      "id": "P05",
+      "title": "Polyglot semantic translation",
+      "source": "DOC3 polyglot, Graphic LOVE Language, corpora",
+      "advance": "Six-language examples and five article witnesses, visual node/arc/synthesis/boundary notation. Distinguish translation from execution and governing authority.",
+      "runtime": "Full extracted code and article views; one separately implemented Go calculation branch."
+    },
+    {
+      "id": "P06",
+      "title": "Harmonic measurement branch",
+      "source": "DOC2 station constants; DOC3 measurement, Art. IV",
+      "advance": "W=7.83*phi^L*deviceWeight*phi^(ordinal/9); RADICAL HARMONY reproducible. Compare stored W against both document-declared device and polyglot device weights, preserve discrepancies.",
+      "runtime": "Live comparison of all 15 records. Earlier W_floor/fibre branches unchanged."
+    },
+    {
+      "id": "P07",
+      "title": "Boundary versus authority",
+      "source": "DOC3 boundary",
+      "advance": "Compute reciprocal golden interval and directional Good Hope. Numerical proximity does not constitute human consent or authorize anticipation/action.",
+      "runtime": "Read-only comparison; optional Member-elected conservation, subject to hold."
+    },
+    {
+      "id": "P08",
+      "title": "Cross-layer source continuity",
+      "source": "DOC1 §5; DOC2 layer addresses; DOC3 formal TesseractAddress",
+      "advance": "Historical semantic L00–L07 and current boot-layer L0–L7 are distinct coordinate namespaces. Supplementary source root attaches to L3 and SOUL reflection, not to a rewritten Foundation.",
+      "runtime": "EQ8 outward payload includes new source root and counts; Tutor reads new sources."
+    },
+    {
+      "id": "P09",
+      "title": "Expressive inheritance",
+      "source": "All three original HTML/CSS/JS",
+      "advance": "Gold, indigo, teal, typographic hierarchy, staged revelation, weighted maps, graphical language. Avoid mandatory remote fonts and raw script execution.",
+      "runtime": "Local regenerated face consumes data and actual runtime calculation. Earlier full native interface preserved."
+    }
+  ],
+  "deltas": [
+    {
+      "id": "ECO-01",
+      "finding": "Standard arithmetic: 0²=0 and 1²=1. The as-if function g(0)=1,g(1)=2,g(n)=n² otherwise is a distinct piecewise map. C1 is a correspondence, not a biconditional of simultaneously true standard arithmetic propositions. Binomial and ordinary power laws cannot be asserted for g; derivative at a discontinuity is not obtained from the ordinary power rule. Type closure is not a mathematical fixed point. 2 is prime, not a composite integer. Standard semirings also normally have absorbing zero.",
+      "standing": "QUALIFIED_CONFLICT_PRESERVED"
+    },
+    {
+      "id": "ECO-02",
+      "finding": "Historical station W values and polyglot derivations disagree at several nodes; DOC2 assigns PHI to every station device whereas DOC3 assigns different weights to ANAPHORA/HYPOPHORA. Preserve both. Six-decimal printed results are approximate. W scalar is not an empirical physical frequency or a human value.",
+      "standing": "OPEN_FORMULA_RECONCILIATION"
+    },
+    {
+      "id": "ECO-03",
+      "finding": "The historical DELTA ordinals and labels are not a single consistent registry (eight study dimensions versus nine-ordinal harmonic system; historical AFFECT/HISTORY/IDENTITY mappings). Preserve coordinates with document namespaces. No mapping to native EQ8 F,C,I,R,K,V,E,G inferred.",
+      "standing": "OPEN_NAMESPACE_RECONCILIATION"
+    },
+    {
+      "id": "ECO-04",
+      "finding": "Golden interval is reciprocal for positive ratios, Good Hope formula abs(r-1)<1-1/phi is not reciprocal in general. Neither permits inferred human consent or execution.",
+      "standing": "QUALIFIED_NUMERICAL_ONLY"
+    },
+    {
+      "id": "ECO-05",
+      "finding": "DOC3 Python example defines PolarBoundary field() without @dataclass; comparison would fail. Python Enum equal-valued devices alias. TypeScript const assertions on computed values may fail compilation. SQL, Rust, Scheme and assembly examples are preserved but not certified. The assembly is explicitly conceptual.",
+      "standing": "OPEN_LANGUAGE_TESTS"
+    },
+    {
+      "id": "ECO-06",
+      "finding": "The supplied 88-book/canon and completion assertions are historical claims, not independent evidence of a complete Bible translation, authenticated constitutional authority, or OMEGA. Quoted verse wording and source traditions remain as supplied; no new translations claimed.",
+      "standing": "SOURCE_CLAIM_NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "id": "ECO-07",
+      "finding": "Original documents reference remote Google Fonts and their HTML interactions lack complete verified accessibility/runtime integration. Keep originals byte-identical; generated local FORM does not execute originals or require external fonts.",
+      "standing": "LOCAL_SAFE_DERIVATIVE_NOT_FULL_MORPHOGENESIS"
+    },
+    {
+      "id": "ECO-08",
+      "finding": "The prior boot connector remains bounded firmware code, not a full native corpus or driver ecology. Supplementary documents are hosted-side embedded inheritance; physical boot and full semantic cross-layer operation remain OPEN.",
+      "standing": "OPEN_NATIVE_PORT"
+    }
+  ],
+  "measurement": [
+    {
+      "name": "HEART",
+      "declared": 170.847212,
+      "derived": 170.84721151141093,
+      "delta": -4.885890803052462e-07
+    },
+    {
+      "name": "VOICE",
+      "declared": 274.120494,
+      "derived": 274.1204942547225,
+      "delta": 2.547224653426383e-07
+    },
+    {
+      "name": "JOY",
+      "declared": 313.328816,
+      "derived": 313.32881578764704,
+      "delta": -2.1235297253952012e-07
+    },
+    {
+      "name": "SOUL",
+      "declared": 455.560729,
+      "derived": 455.5607294988808,
+      "delta": 4.988808086636709e-07
+    },
+    {
+      "name": "CORNERSTONE",
+      "declared": 480.5816,
+      "derived": 480.581588560936,
+      "delta": -1.1439063996476762e-05
+    },
+    {
+      "name": "CAPSTONE",
+      "declared": 506.9767,
+      "derived": 506.9766735991676,
+      "delta": -2.6400832382478256e-05
+    },
+    {
+      "name": "RADICAL HARMONY",
+      "declared": 595.183008,
+      "derived": 595.1830084849972,
+      "delta": 4.849972583542694e-07
+    },
+    {
+      "name": "EROS",
+      "declared": 142.3,
+      "derived": 101.94419716776547,
+      "delta": -40.355802832234545
+    },
+    {
+      "name": "STORGE",
+      "declared": 89.7,
+      "derived": 101.94419716776547,
+      "delta": 12.244197167765464
+    },
+    {
+      "name": "AHAVA",
+      "declared": 162.1,
+      "derived": 193.64785781152054,
+      "delta": 31.547857811520544
+    },
+    {
+      "name": "PHILIA",
+      "declared": 185.4,
+      "derived": 246.32007513625413,
+      "delta": 60.92007513625413
+    },
+    {
+      "name": "ELECT-LOVE",
+      "declared": 243.8,
+      "derived": 297.0157560980761,
+      "delta": 53.2157560980761
+    },
+    {
+      "name": "HESED",
+      "declared": 390.6,
+      "derived": 252.99791473623694,
+      "delta": -137.6020852637631
+    },
+    {
+      "name": "SOPHIA-LOVE",
+      "declared": 480.2,
+      "derived": 380.996186386771,
+      "delta": -99.20381361322899
+    },
+    {
+      "name": "AGAPĒ",
+      "declared": 601.0,
+      "derived": 595.1830084849972,
+      "delta": -5.816991515002769
+    }
+  ],
+  "math_law": "W recovered polyglot branch evaluated using source constant 7.83 and mathematical phi; no prior law overwritten.",
+  "boundary": "No financial, sensor, device, Foundation or external provider authority derives from a source or scalar."
+}
